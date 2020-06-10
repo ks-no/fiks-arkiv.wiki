@@ -1,3 +1,7 @@
+Avklaringspunkter
+* Der en ønsker synkroniserte brukere mellom arkiv og fagsystem så må noe mer enn navn benyttes. Feks referanseSaksbehandler:systemid eller saksbehandlerInit - https://github.com/difi/move-messagetypes/issues/5
+* Skjerming - se https://github.com/ks-no/gi-arkiv-2.0/wiki/Eksempel-forenklet:-Skjerming
+
 ![](https://github.com/Arkitektum/fiks.io.fagsystem.arkiv.sample/blob/master/ks.fiks.io.fagsystem.arkiv.sample/doc/datamodellforenklet.png)
 
 Det legges opp til et bibliotek på klientsiden som inneholder denne modellen og konverterer til den fulle arkivmeldingen før oversending til arkivet.
