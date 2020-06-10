@@ -1,3 +1,9 @@
+Avklaringspunkter
+* Struktur på angi begrunnelse/hjemmel i forenklet modell
+* I forenklet benytte skjerming...ja/nei for enklere identifisere feks hvem av partene som skal være skjermet
+* I arkivmelding hvordan angi at en korrespondansepart er skjermet?
+* Kan det være forskjellig hjemmel på skjermingen på journalpost og et dokument i den forenkla modellen? 
+
 Eksempel fra forenklet bibliotek
 ```csharp
 //Fagsystem definerer ønsket struktur
@@ -83,10 +89,7 @@ Eksempel fra forenklet bibliotek
             string payload = Arkivintegrasjon.Serialize(arkivmelding);
 
 ```
-* Struktur på angi begrunnelse/hjemmel i forenklet modell
-* I forenklet benytte skjerming...ja/nei for enklere identifisere feks hvem av partene som skal være skjermet
-* I arkivmelding hvordan angi at en korrespondansepart er skjermet?
-* Kan det være forskjellig hjemmel på skjermingen på journalpost og et dokument i den forenkla modellen? 
+
 
 Eksempel på arkivmelding.xml
 ```xml
