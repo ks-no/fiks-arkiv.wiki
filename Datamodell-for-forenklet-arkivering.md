@@ -2,7 +2,7 @@
 
 Det legges opp til et bibliotek på klientsiden som inneholder denne modellen og konverterer til den fulle arkivmeldingen før oversending til arkivet.
 
-Meldingsprotokoll for forenklet arkivering (no.geointegrasjon.arkiv.oppdatering.arkivmeldingforenklet.v1):
+**Meldingsprotokoll for forenklet arkivering (no.geointegrasjon.arkiv.oppdatering.arkivmeldingforenklet.v1):**
 * no.geointegrasjon.arkiv.oppdatering.arkivmeldingforenklet.innkommende.v1
 * no.geointegrasjon.arkiv.oppdatering.arkivmeldingforenklet.utgaaende.v1
 * no.geointegrasjon.arkiv.oppdatering.arkivmeldingforenklet.notat.v1
