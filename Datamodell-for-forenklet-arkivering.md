@@ -1,0 +1,16 @@
+![](https://github.com/Arkitektum/fiks.io.fagsystem.arkiv.sample/blob/master/ks.fiks.io.fagsystem.arkiv.sample/doc/datamodellforenklet.png)
+
+Det legges opp til et bibliotek på klientsiden som inneholder denne modellen og konverterer til den fulle arkivmeldingen før oversending til arkivet.
+
+Meldingsprotokoll for forenklet arkivering (no.geointegrasjon.arkiv.oppdatering.arkivmeldingforenklet.v1):
+* no.geointegrasjon.arkiv.oppdatering.arkivmeldingforenklet.innkommende.v1
+* no.geointegrasjon.arkiv.oppdatering.arkivmeldingforenklet.utgaaende.v1
+* no.geointegrasjon.arkiv.oppdatering.arkivmeldingforenklet.notat.v1
+* no.geointegrasjon.arkiv.oppdatering.arkivmeldingforenklet.oppdatersaksmappe.v1
+* no.geointegrasjon.arkiv.oppdatering.arkivmeldingforenklet.fordelesaksmappe.v1
+* no.geointegrasjon.arkiv.oppdatering.arkivmeldingforenklet.avsluttemappe.v1
+* no.geointegrasjon.arkiv.oppdatering.arkivmeldingforenklet.gjenaapnemappe.v1
+* no.geointegrasjon.arkiv.oppdatering.arkivmeldingforenklet.oppdaterregistrering.v1
+* no.geointegrasjon.arkiv.oppdatering.arkivmeldingforenklet.fordeleregistrering.v1
+* no.geointegrasjon.arkiv.oppdatering.arkivmeldingforenklet.ekspedere.v1
+* ....
