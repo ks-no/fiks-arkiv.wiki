@@ -1,7 +1,7 @@
 
 
 Uttrekk av arkivmelding med referanse til en hovedmappe
-'''xml
+```xml
 <?xml version="1.0" encoding="utf-16"?>
 <arkivmelding xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.arkivverket.no/standarder/noark5/arkivmelding">
   <system>Fagsystem X</system>
@@ -15,4 +15,4 @@ Uttrekk av arkivmelding med referanse til en hovedmappe
     **<sakssekvensnummer>123456</sakssekvensnummer>**
   **</mappe>**
 </arkivmelding>
-'''
+```
