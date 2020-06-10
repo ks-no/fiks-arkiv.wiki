@@ -1,5 +1,5 @@
 Eksempel som viser hvordan en først kan bruke det forenklede biblioteket for så å legge til utvidet funksjonalitet som en trenger på arkivmeldingen.
-
+Se https://github.com/ks-no/gi-arkiv-2.0/wiki/Eksempel-forenklet:-Opprette-en-ny-innkommende-journalpost for innledning til eksempel under
 ```csharp
             //Konverterer til arkivmelding xml
             var arkivmelding = Arkivintegrasjon.ConvertForenkletInnkommendeToArkivmelding(inng);
