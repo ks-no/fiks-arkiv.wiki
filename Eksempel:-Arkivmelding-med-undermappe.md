@@ -1,4 +1,16 @@
+```csharp
+            //Konverterer til arkivmelding xml
+            var arkivmelding = Arkivintegrasjon.ConvertForenkletInnkommendeToArkivmelding(inng);
 
+            foreach (var item in arkivmelding.Items) {
+                if (item is saksmappe) {
+                    ((saksmappe)item).ReferanseForeldermappe = "f3fd5a87-8703-4771-834f-5bba65df0223";
+                }
+            
+            }
+
+            string payload = Arkivintegrasjon.Serialize(arkivmelding);
+```
 
 Uttrekk av arkivmelding med referanse til en hovedmappe
 ```xml
