@@ -1,0 +1,159 @@
+Eksempel fra forenklet bibliotek
+```csharp
+//Fagsystem definerer ønsket struktur
+            ArkivmeldingForenkletInnkommende inng = new ArkivmeldingForenkletInnkommende();
+            inng.sluttbrukerIdentifikator = "Fagsystemets brukerid";
+
+            inng.nyInnkommendeJournalpost = new InnkommendeJournalpost
+            {
+                tittel = "Tittel som skal skjermes",
+                mottattDato = DateTime.Today,
+                dokumentetsDato = DateTime.Today.AddDays(-2),
+                **offentlighetsvurdertDato = DateTime.Today,**
+                **skjermetTittel = true,**
+                **offentligTittel = "Skjermet tittel som kan offentliggjøres",**
+                   
+            };
+            //Begrunnelse for skjerming og hjemmel
+
+            inng.nyInnkommendeJournalpost.referanseEksternNøkkel = new EksternNøkkel
+            {
+                fagsystem = "Fagsystem X",
+                nøkkel = "e4712424-883c-4068-9cb7-97ac679d7232"
+            };
+
+            inng.nyInnkommendeJournalpost.internMottaker = new List<KorrespondansepartIntern>
+            {
+                new KorrespondansepartIntern() {
+                    administrativEnhet = "Oppmålingsetaten",
+                    referanseAdministrativEnhet = "b631f24b-48fb-4b5c-838e-6a1f7d56fae2"
+                }
+            };
+
+            inng.nyInnkommendeJournalpost.mottaker = new List<Korrespondansepart>
+            {
+                new Korrespondansepart() {
+                    navn = "Test kommune",
+                    enhetsidentifikator = new Enhetsidentifikator() {
+                        organisasjonsnummer = "123456789"
+                    },
+                    postadresse = new EnkelAdresse() {
+                        adresselinje1 = "Oppmålingsetaten",
+                        adresselinje2 = "Rådhusgate 1",
+                        postnr = "3801",
+                        poststed = "Bø"
+                    }
+                }
+            };
+
+
+            inng.nyInnkommendeJournalpost.avsender = new List<Korrespondansepart>
+            {
+                new Korrespondansepart() {
+                    navn = "Anita Avsender",
+                    **skjermetKorrespondansepart = true,**
+                    personid = new Personidentifikator() { personidentifikatorType = "F",  personidentifikatorNr = "12345678901"},
+                    postadresse = new EnkelAdresse() {
+                        adresselinje1 = "Gate 1",
+                        postnr = "3801",
+                        poststed = "Bø" }
+                }
+            };
+
+
+            inng.nyInnkommendeJournalpost.hoveddokument = new ForenkletDokument
+            {
+                tittel = "Sensitiv info",
+                filnavn = "brev.pdf",
+                **skjermetDokument = true**
+            };
+
+            inng.nyInnkommendeJournalpost.vedlegg = new List<ForenkletDokument>
+            {
+                new ForenkletDokument(){
+                    tittel = "Vedlegg 1",
+                    filnavn = "vedlegg.pdf"
+                }
+            };
+
+            //osv...
+
+            //Konverterer til arkivmelding xml
+            var arkivmelding = Arkivintegrasjon.ConvertForenkletInnkommendeToArkivmelding(inng);
+            string payload = Arkivintegrasjon.Serialize(arkivmelding);
+
+```
+* Struktur på angi begrunnelse/hjemmel i forenklet modell
+* I forenklet benytte skjerming...ja/nei for enklere identifisere feks hvem av partene som skal være skjermet
+* I arkivmelding hvordan angi at en korrespondansepart er skjermet?
+* Kan det være forskjellig hjemmel på skjermingen på journalpost og et dokument i den forenkla modellen? 
+
+Eksempel på arkivmelding.xml
+```xml
+<?xml version="1.0" encoding="utf-16"?>
+<arkivmelding xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.arkivverket.no/standarder/noark5/arkivmelding">
+  <system>Fagsystem X</system>
+  <meldingId>e4712424-883c-4068-9cb7-97ac679d7232</meldingId>
+  <tidspunkt>2020-06-10T12:35:27.8172426+02:00</tidspunkt>
+  <antallFiler>2</antallFiler>
+  <registrering xsi:type="journalpost">
+ **   <skjerming>**
+      **<skjermingshjemmel>Offl. § 26.1</skjermingshjemmel>**
+      **<skjermingMetadata>tittel</skjermingMetadata>**
+      **<skjermingMetadata>korrespondansepart</skjermingMetadata>**
+    **</skjerming>**
+    <dokumentbeskrivelse>
+      <dokumentstatus>F</dokumentstatus>
+      <tittel>Sensitiv info</tittel>
+      <tilknyttetRegistreringSom>H</tilknyttetRegistreringSom>
+      **<skjerming>**
+        **<skjermingshjemmel>Offl. § 26.1</skjermingshjemmel>**
+        **<skjermingDokument>Hele</skjermingDokument>**
+      **</skjerming>**
+      <dokumentobjekt>
+        <referanseDokumentfil>brev.pdf</referanseDokumentfil>
+      </dokumentobjekt>
+    </dokumentbeskrivelse>
+    <dokumentbeskrivelse>
+      <dokumentstatus>F</dokumentstatus>
+      <tittel>Vedlegg 1</tittel>
+      <tilknyttetRegistreringSom>V</tilknyttetRegistreringSom>
+      <dokumentobjekt>
+        <referanseDokumentfil>vedlegg.pdf</referanseDokumentfil>
+      </dokumentobjekt>
+    </dokumentbeskrivelse>
+    **<tittel>Tittel som skal skjermes</tittel>**
+    **<offentligTittel>Skjermet tittel som kan offentliggjøres</offentligTittel>**
+    <korrespondansepart>
+      <korrespondanseparttype>EM</korrespondanseparttype>
+      <korrespondansepartNavn>Test kommune</korrespondansepartNavn>
+      <organisasjonsnummer>
+        <organisasjonsnummer>123456789</organisasjonsnummer>
+      </organisasjonsnummer>
+      <postadresse>Oppmålingsetaten</postadresse>
+      <postadresse>Rådhusgate 1</postadresse>
+      <postnummer>3801</postnummer>
+      <poststed>Bø</poststed>
+    </korrespondansepart>
+    **<korrespondansepart>**
+      **<korrespondanseparttype>EA</korrespondanseparttype>**
+      **<korrespondansepartNavn>Anita Avsender</korrespondansepartNavn>**
+      **<foedselsnummer>**
+        **<foedselsnummer>12345678901</foedselsnummer>**
+      **</foedselsnummer>**
+      **<postadresse>Gate 1</postadresse>**
+      **<postnummer>3801</postnummer>**
+      **<poststed>Bø</poststed>**
+    **</korrespondansepart>**
+    <korrespondansepart>
+      <korrespondanseparttype>IM</korrespondanseparttype>
+      <korrespondansepartNavn>Oppmålingsetaten</korrespondansepartNavn>
+      <administrativEnhet>Oppmålingsetaten</administrativEnhet>
+    </korrespondansepart>
+    <journalposttype>I</journalposttype>
+    <dokumentetsDato>2020-06-08</dokumentetsDato>
+    <mottattDato>2020-06-10T00:00:00+02:00</mottattDato>
+    <offentlighetsvurdertDato>2020-06-10</offentlighetsvurdertDato>
+  </registrering>
+</arkivmelding>
+```
