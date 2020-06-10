@@ -1,3 +1,5 @@
+Eksempel som viser hvordan en først kan bruke det forenklede biblioteket for så å legge til utvidet funksjonalitet som en trenger på arkivmeldingen.
+
 ```csharp
             //Konverterer til arkivmelding xml
             var arkivmelding = Arkivintegrasjon.ConvertForenkletInnkommendeToArkivmelding(inng);
