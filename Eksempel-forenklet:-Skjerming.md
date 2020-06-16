@@ -2,7 +2,8 @@ Avklaringspunkter
 * Struktur på angi begrunnelse/hjemmel i forenklet modell
 * I forenklet benytte skjerming...ja/nei for enklere identifisere feks hvem av partene som skal være skjermet
 * I arkivmelding hvordan angi at en korrespondansepart er skjermet?
-* Kan det være forskjellig hjemmel på skjermingen på journalpost og et dokument i den forenkla modellen? 
+* Kan det være forskjellig hjemmel på skjermingen på journalpost og et dokument i den forenkla modellen?
+* Skal det være mulig å lagre en skjermet/sladdet variant av et dokument? Eller utføres det av arkivet ved innsynsbegjæring? - tilbakemelding fra eByggesak er at saksbehandler må ha mulighet til å lage sladdet versjon allerede ved innregistrering. 
 
 Eksempel fra forenklet bibliotek
 ```csharp
