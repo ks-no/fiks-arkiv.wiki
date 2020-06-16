@@ -19,9 +19,13 @@ Eksempel fra forenklet bibliotek
                 **offentlighetsvurdertDato = DateTime.Today,**
                 **skjermetTittel = true,**
                 **offentligTittel = "Skjermet tittel som kan offentliggjøres",**
+                **skjerming = new Skjerming()**
+                **{**
+                     **skjermingshjemmel= "Offl. § 26.1"**
+                **}**
                    
             };
-            //Begrunnelse for skjerming og hjemmel
+            //Begrunnelse for skjerming må hjemles - Offentleglova kapittel 3 https://lovdata.no/dokument/NL/lov/2006-05-19-16/KAPITTEL_3#KAPITTEL_3
 
             inng.nyInnkommendeJournalpost.referanseEksternNøkkel = new EksternNøkkel
             {
@@ -56,22 +60,22 @@ Eksempel fra forenklet bibliotek
 
             inng.nyInnkommendeJournalpost.avsender = new List<Korrespondansepart>
             {
-                new Korrespondansepart() {
-                    navn = "Anita Avsender",
+                **new Korrespondansepart() {**
+                    **navn = "Anita Avsender",**
                     **skjermetKorrespondansepart = true,**
-                    personid = new Personidentifikator() { personidentifikatorType = "F",  personidentifikatorNr = "12345678901"},
-                    postadresse = new EnkelAdresse() {
-                        adresselinje1 = "Gate 1",
-                        postnr = "3801",
-                        poststed = "Bø" }
-                }
+                    **personid = new Personidentifikator() { personidentifikatorType = "F",  personidentifikatorNr = "12345678901"},**
+                    **postadresse = new EnkelAdresse() {**
+                        **adresselinje1 = "Gate 1",**
+                        **postnr = "3801",**
+                        **poststed = "Bø" }**
+                **}**
             };
 
 
             inng.nyInnkommendeJournalpost.hoveddokument = new ForenkletDokument
             {
-                tittel = "Sensitiv info",
-                filnavn = "brev.pdf",
+                **tittel = "Sensitiv info",**
+                **filnavn = "brev.pdf",**
                 **skjermetDokument = true**
             };
 
@@ -98,26 +102,26 @@ Eksempel på arkivmelding.xml
 <arkivmelding xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.arkivverket.no/standarder/noark5/arkivmelding">
   <system>Fagsystem X</system>
   <meldingId>e4712424-883c-4068-9cb7-97ac679d7232</meldingId>
-  <tidspunkt>2020-06-10T12:35:27.8172426+02:00</tidspunkt>
+  <tidspunkt>2020-06-16T15:25:22.9481096+02:00</tidspunkt>
   <antallFiler>2</antallFiler>
   <registrering xsi:type="journalpost">
- **   <skjerming>**
+    **<skjerming>**
       **<skjermingshjemmel>Offl. § 26.1</skjermingshjemmel>**
       **<skjermingMetadata>tittel</skjermingMetadata>**
       **<skjermingMetadata>korrespondansepart</skjermingMetadata>**
     **</skjerming>**
-    <dokumentbeskrivelse>
-      <dokumentstatus>F</dokumentstatus>
-      <tittel>Sensitiv info</tittel>
-      <tilknyttetRegistreringSom>H</tilknyttetRegistreringSom>
+    **<dokumentbeskrivelse>**
+      **<dokumentstatus>F</dokumentstatus>**
+      **<tittel>Sensitiv info</tittel>**
+      **<tilknyttetRegistreringSom>H</tilknyttetRegistreringSom>**
       **<skjerming>**
         **<skjermingshjemmel>Offl. § 26.1</skjermingshjemmel>**
         **<skjermingDokument>Hele</skjermingDokument>**
       **</skjerming>**
-      <dokumentobjekt>
-        <referanseDokumentfil>brev.pdf</referanseDokumentfil>
-      </dokumentobjekt>
-    </dokumentbeskrivelse>
+      **<dokumentobjekt>**
+        **<referanseDokumentfil>brev.pdf</referanseDokumentfil>**
+      **</dokumentobjekt>**
+    **</dokumentbeskrivelse>**
     <dokumentbeskrivelse>
       <dokumentstatus>F</dokumentstatus>
       <tittel>Vedlegg 1</tittel>
@@ -126,8 +130,8 @@ Eksempel på arkivmelding.xml
         <referanseDokumentfil>vedlegg.pdf</referanseDokumentfil>
       </dokumentobjekt>
     </dokumentbeskrivelse>
-    **<tittel>Tittel som skal skjermes</tittel>**
-    **<offentligTittel>Skjermet tittel som kan offentliggjøres</offentligTittel>**
+   ** <tittel>Tittel som skal skjermes</tittel>**
+    <offentligTittel>Skjermet tittel som kan offentliggjøres</offentligTittel>
     <korrespondansepart>
       <korrespondanseparttype>EM</korrespondanseparttype>
       <korrespondansepartNavn>Test kommune</korrespondansepartNavn>
@@ -155,9 +159,9 @@ Eksempel på arkivmelding.xml
       <administrativEnhet>Oppmålingsetaten</administrativEnhet>
     </korrespondansepart>
     <journalposttype>I</journalposttype>
-    <dokumentetsDato>2020-06-08</dokumentetsDato>
-    <mottattDato>2020-06-10T00:00:00+02:00</mottattDato>
-    <offentlighetsvurdertDato>2020-06-10</offentlighetsvurdertDato>
+    <dokumentetsDato>2020-06-14</dokumentetsDato>
+    <mottattDato>2020-06-16T00:00:00+02:00</mottattDato>
+    <offentlighetsvurdertDato>2020-06-16</offentlighetsvurdertDato>
   </registrering>
 </arkivmelding>
 ```
