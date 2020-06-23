@@ -97,5 +97,71 @@ Eksempel
 ```
 
 ```xml
-...
+<?xml version="1.0" encoding="utf-16"?>
+<arkivmelding xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.arkivverket.no/standarder/noark5/arkivmelding">
+  <system>Fagsystem X</system>
+  <meldingId>e4712424-883c-4068-9cb7-97ac679d7232</meldingId>
+  <tidspunkt>2020-06-23T13:55:18.2198448+02:00</tidspunkt>
+  <antallFiler>2</antallFiler>
+  <mappe xsi:type="saksmappe">
+    <tittel>Tittel mappe</tittel>
+    <klasse>
+      <klassifikasjonssystem>GID</klassifikasjonssystem>
+      <klasseID>0822-1/23</klasseID>
+    </klasse>
+    <klasse>
+      <klassifikasjonssystem>KK</klassifikasjonssystem>
+      <klasseID>L3</klasseID>
+    </klasse>
+    <registrering xsi:type="journalpost">
+      <dokumentbeskrivelse>
+        <dokumentstatus>F</dokumentstatus>
+        <tittel>Rekvisisjon av oppmålingsforretning</tittel>
+        <tilknyttetRegistreringSom>H</tilknyttetRegistreringSom>
+        <dokumentobjekt>
+          <referanseDokumentfil>rekvisisjon.pdf</referanseDokumentfil>
+        </dokumentobjekt>
+      </dokumentbeskrivelse>
+      <dokumentbeskrivelse>
+        <dokumentstatus>F</dokumentstatus>
+        <tittel>Vedlegg 1</tittel>
+        <tilknyttetRegistreringSom>V</tilknyttetRegistreringSom>
+        <dokumentobjekt>
+          <referanseDokumentfil>vedlegg.pdf</referanseDokumentfil>
+        </dokumentobjekt>
+      </dokumentbeskrivelse>
+      <tittel>Tittel journalpost</tittel>
+      <korrespondansepart>
+        <korrespondanseparttype>EM</korrespondanseparttype>
+        <korrespondansepartNavn>Test kommune</korrespondansepartNavn>
+        <organisasjonsnummer>
+          <organisasjonsnummer>123456789</organisasjonsnummer>
+        </organisasjonsnummer>
+        <postadresse>Oppmålingsetaten</postadresse>
+        <postadresse>Rådhusgate 1</postadresse>
+        <postnummer>3801</postnummer>
+        <poststed>Bø</poststed>
+      </korrespondansepart>
+      <korrespondansepart>
+        <korrespondanseparttype>EA</korrespondanseparttype>
+        <korrespondansepartNavn>Anita Avsender</korrespondansepartNavn>
+        <foedselsnummer>
+          <foedselsnummer>12345678901</foedselsnummer>
+        </foedselsnummer>
+        <postadresse>Gate 1</postadresse>
+        <postnummer>3801</postnummer>
+        <poststed>Bø</poststed>
+      </korrespondansepart>
+      <korrespondansepart>
+        <korrespondanseparttype>IM</korrespondanseparttype>
+        <korrespondansepartNavn>Oppmålingsetaten</korrespondansepartNavn>
+        <administrativEnhet>Oppmålingsetaten</administrativEnhet>
+      </korrespondansepart>
+      <journalposttype>I</journalposttype>
+      <dokumentetsDato>2020-06-21</dokumentetsDato>
+      <mottattDato>2020-06-23T00:00:00+02:00</mottattDato>
+      <offentlighetsvurdertDato>2020-06-23</offentlighetsvurdertDato>
+    </registrering>
+  </mappe>
+</arkivmelding>
 ```
