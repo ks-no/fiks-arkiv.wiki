@@ -1,9 +1,9 @@
 Avklaringspunkter
-* Struktur på angi begrunnelse/hjemmel i forenklet modell
+* Struktur på angi begrunnelse/hjemmel i forenklet modell - begrunnes med skjermingshjemmel på journalpost
 * I forenklet benytte skjerming...ja/nei for enklere identifisere feks hvem av partene som skal være skjermet
-* I arkivmelding hvordan angi at en korrespondansepart er skjermet?
+* I arkivmelding hvordan angi at en korrespondansepart er skjermet? - https://github.com/difi/move-messagetypes/issues/6
 * Kan det være forskjellig hjemmel på skjermingen på journalpost og et dokument i den forenkla modellen?
-* Skal det være mulig å lagre en skjermet/sladdet variant av et dokument? Eller utføres det av arkivet ved innsynsbegjæring? - tilbakemelding fra eByggesak er at saksbehandler må ha mulighet til å lage sladdet versjon allerede ved innregistrering. 
+* Skal det være mulig å lagre en skjermet/sladdet variant av et dokument? Eller utføres det av arkivet ved innsynsbegjæring? - tilbakemelding fra eByggesak er at saksbehandler må ha mulighet til å lage sladdet versjon allerede ved innregistrering. Egen struktur for offentligDokument?
 
 Eksempel fra forenklet bibliotek
 ```csharp
