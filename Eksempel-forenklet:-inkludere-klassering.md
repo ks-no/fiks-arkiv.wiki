@@ -1,5 +1,6 @@
 Avklaringer
 * klasse vs nasjonale identifikatorer
+* vurdere enum på denne personidentifikatorType = "F"
 
 
 Eksempel
