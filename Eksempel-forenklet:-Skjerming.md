@@ -5,6 +5,8 @@ Avklaringspunkter
 * Kan det være forskjellig hjemmel på skjermingen på journalpost og et dokument i den forenkla modellen?
 * Skal det være mulig å lagre en skjermet/sladdet variant av et dokument? Eller utføres det av arkivet ved innsynsbegjæring? - tilbakemelding fra eByggesak er at saksbehandler må ha mulighet til å lage sladdet versjon allerede ved innregistrering. Egen struktur for offentligDokument?
 
+Kommentarer
+* Arne Bakken personidentifikatorType = "F" . Dette bør være en konstant personidentifikatorType = personidentifikatorType.Fodselsnummer
 Eksempel fra forenklet bibliotek
 ```csharp
 //Fagsystem definerer ønsket struktur
