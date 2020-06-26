@@ -1,6 +1,8 @@
 Avklaringer
 * klasse vs nasjonale identifikatorer
 * vurdere enum på denne personidentifikatorType = "F"
+* vurdere om f.eks. offentlighetsvurdertDato trengs
+* bruk av UUID i referanser vs. "initialer", ref. administrativ enhet
 
 
 Eksempel
