@@ -108,7 +108,7 @@ Eksempel
 <arkivmelding xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.arkivverket.no/standarder/noark5/arkivmelding">
   <system>Fagsystem X</system>
   <meldingId>e4712424-883c-4068-9cb7-97ac679d7232</meldingId>
-  <tidspunkt>2020-06-23T13:55:18.2198448+02:00</tidspunkt>
+  <tidspunkt>2020-06-26T13:09:18.4912905+02:00</tidspunkt>
   <antallFiler>2</antallFiler>
   <mappe xsi:type="saksmappe">
     <tittel>Tittel mappe</tittel>
@@ -117,8 +117,14 @@ Eksempel
       <klasseID>0822-1/23</klasseID>
     </klasse>
     <klasse>
+      <klassifikasjonssystem>Personnummer</klassifikasjonssystem>
+      <klasseID>19085830948</klasseID>
+      <tittel>Hans Hansen</tittel>
+    </klasse>
+    <klasse>
       <klassifikasjonssystem>KK</klassifikasjonssystem>
       <klasseID>L3</klasseID>
+      <tittel>Byggesaksbehandling</tittel>
     </klasse>
     <registrering xsi:type="journalpost">
       <dokumentbeskrivelse>
@@ -165,9 +171,9 @@ Eksempel
         <administrativEnhet>Oppmålingsetaten</administrativEnhet>
       </korrespondansepart>
       <journalposttype>I</journalposttype>
-      <dokumentetsDato>2020-06-21</dokumentetsDato>
-      <mottattDato>2020-06-23T00:00:00+02:00</mottattDato>
-      <offentlighetsvurdertDato>2020-06-23</offentlighetsvurdertDato>
+      <dokumentetsDato>2020-06-24</dokumentetsDato>
+      <mottattDato>2020-06-26T00:00:00+02:00</mottattDato>
+      <offentlighetsvurdertDato>2020-06-26</offentlighetsvurdertDato>
     </registrering>
   </mappe>
 </arkivmelding>
