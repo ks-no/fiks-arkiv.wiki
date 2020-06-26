@@ -11,15 +11,22 @@ Eksempel
             inng.referanseSaksmappe = new Saksmappe()
             {
                 tittel ="Tittel mappe",
-                klasse = new List<Klasse>
+                 klasse = new List<Klasse>
                 { 
                     new Klasse(){ 
                         klassifikasjonssystem = "GID", 
-                        klasseID = "0822-1/23" 
+                        klasseID = "0822-1/23"
+                       
+                    },
+                    new Klasse(){
+                        klassifikasjonssystem = "Personnummer",
+                        klasseID = "19085830948",
+                        tittel = "Hans Hansen"
                     },
                     new Klasse(){
                         klassifikasjonssystem = "KK",
-                        klasseID = "L3"
+                        klasseID = "L3",
+                        tittel = "Byggesaksbehandling"
                     },
                 },
                 referanseEksternNøkkel = new EksternNøkkel
