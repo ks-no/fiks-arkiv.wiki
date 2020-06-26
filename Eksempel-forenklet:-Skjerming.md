@@ -7,6 +7,7 @@ Avklaringspunkter
 
 Kommentarer
 * Arne Bakken personidentifikatorType = "F" . Dette bør være en konstant personidentifikatorType = personidentifikatorType.Fodselsnummer
+
 Eksempel fra forenklet bibliotek
 ```csharp
 //Fagsystem definerer ønsket struktur
