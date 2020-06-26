@@ -19,7 +19,7 @@ Eksempel
                        
                     },
                     new Klasse(){
-                        klassifikasjonssystem = "Personnummer",
+                        klassifikasjonssystem = "Fødselsnummer",
                         klasseID = "19085830948",
                         tittel = "Hans Hansen"
                     },
@@ -117,7 +117,7 @@ Eksempel
       <klasseID>0822-1/23</klasseID>
     </klasse>
     <klasse>
-      <klassifikasjonssystem>Personnummer</klassifikasjonssystem>
+      <klassifikasjonssystem>Fødselsnummer</klassifikasjonssystem>
       <klasseID>19085830948</klasseID>
       <tittel>Hans Hansen</tittel>
     </klasse>
