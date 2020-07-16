@@ -1,3 +1,6 @@
+Kommentarer:
+* Ragnar Sturtzel: Kunne angi mappe i mappe er mer intuitivt og antagelig enklere i bruk.
+
 Eksempel som viser hvordan en først kan bruke det forenklede biblioteket for så å legge til utvidet funksjonalitet som en trenger på arkivmeldingen.
 Se https://github.com/ks-no/gi-arkiv-2.0/wiki/Eksempel-forenklet:-Opprette-en-ny-innkommende-journalpost for innledning til eksempel under
 ```csharp
