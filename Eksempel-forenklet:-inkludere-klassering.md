@@ -5,7 +5,7 @@ Avklaringer
 * vurdere om f.eks. offentlighetsvurdertDato trengs. Denne bør kuttes i den forenklede modellen da arkivet gjerne setter den automatisk. I Noark 4 var dette regulert via spesiell tilgangskode XX som sa "ikke vurdert ennå". Alt annet ga "er offentlighetsvurdert".
 * bruk av UUID i referanser vs. "initialer", ref. administrativ enhet. Det bør vurderes å bruke objektet Kode. Da kan enhet gis navn (beskrivelse) og kode. UUID er lite hensiktsmessig da denne ikke vil være støttet på tvers av systemer og er lite lesverdig. Koder i et hierarki er mer lesverdig, fantes allerede i Noark 3, men er i stadig mindre bruk i systemer der man velger i stedet for at man taster inn. Kandidat for referansegruppe?
 * vurdere om objektet skal hete fødselsnummer, organisasjonsnummer etc. eller i stedet ID-nummer som objekt med type og nummer. Da kan det enkelt utvides uten at klienten trenger å vite om endringene.
-* hvordan vite om en adressat er person eller organisasjon (ut over at ID-nummeret gir hint). Personnavn må tagges i eInnsyn da de ikke skal være søkbare i mer enn et år.
+* hvordan vite om en adressat er person eller organisasjon (ut over at ID-nummeret gir hint). Personnavn må tagges i eInnsyn da de ikke skal være søkbare i mer enn et år. Mulighet for å angi navn som personnavn eller organisasjonsnavn? Personnavn med mulighet for å skille for- og etternavn i stedet for regler om siste ledd er etternavnet?
 
 
 Eksempel
