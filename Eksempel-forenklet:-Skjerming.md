@@ -7,6 +7,9 @@ Avklaringspunkter
 
 Kommentarer
 * Arne Bakken personidentifikatorType = "F" . Dette bør være en konstant personidentifikatorType = personidentifikatorType.Fodselsnummer
+* Ragnar Sturtzel Skjerming bør være et objekt med mulighet for å angi kode, hjemmel, avgraderingsdato, avgraderingsmåte + hva som skal skjermes. Dette legges på sak, journalpost og dokumentbeskrivelse. I stedet for tekstlig angivelse av hva som skal skjermes er det bedre med en boolean på aktuelle objekter som tittel, korrespondansepart, part, ...
+* Ragnar Sturtzel Forenklet struktur trenger ikke objekt for skjerming på de enkelte dokumentene. Det normale er at alle dokumenter følger journalposten. De som trenger å angi at kun dette dokumentet skal skjermes kan benytte de fulle tjenestene.
+* Ragnar Sturtzel Det må være mulig å angi at et dokument er en sladdet versjon og det må være mulig å angi at et dokument er arkivvariant. Sladdet versjon og arkivvariant må kunne legges på i etterkant. Hvis alt er helt ferdig før arkivering kan det være aktuelt å legge ved også en sladdet versjon.
 
 Eksempel fra forenklet bibliotek
 ```csharp
