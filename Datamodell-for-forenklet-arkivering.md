@@ -1,5 +1,6 @@
 Avklaringspunkter
 * Der en ønsker synkroniserte brukere mellom arkiv og fagsystem så må noe mer enn navn benyttes. Feks referanseSaksbehandler:systemid eller saksbehandlerInit - https://github.com/difi/move-messagetypes/issues/5
+En mulighet er å basere seg på objektet kode der beskrivelsen er navnet, koden er ID-en. En systemID er neppe felles på tvers. Initialer er fra gammelt av brukt for å identifisere (også i Noark 3), lenge også brukt for å logge inn. Men nå er e-postadresser i ferd med å ta over som identifikator. Ikke lett dette, tema for referansegruppen?
 * Skjerming - se https://github.com/ks-no/gi-arkiv-2.0/wiki/Eksempel-forenklet:-Skjerming
 
 ![](https://github.com/Arkitektum/fiks.io.fagsystem.arkiv.sample/blob/master/ks.fiks.io.fagsystem.arkiv.sample/doc/datamodellforenklet.png)
