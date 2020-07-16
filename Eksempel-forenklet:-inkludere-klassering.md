@@ -1,8 +1,9 @@
 Avklaringer
-* klasse vs nasjonale identifikatorer
-* vurdere enum på denne personidentifikatorType = "F"
-* vurdere om f.eks. offentlighetsvurdertDato trengs
-* bruk av UUID i referanser vs. "initialer", ref. administrativ enhet
+* klasse vs nasjonale identifikatorer. Utfordringen er når klassen er en nasjonal identifikator. Det er neppe aktuelt med en strukturert klasse, men skriveregler kan standardiseres som f.eks. knr-gnr/bnr og at fnr og orgnr skal skrives uten blanke. Nasjonale identifikatorer bør ideelt være uavhengig av klasse også når klasseringen er på objekt. Da får det heller bli duplikat informasjon. Bruksområdet er forskjellig!
+* vurdere enum på denne personidentifikatorType = "F". Enum betyr ofte at programvare må oppdateres ved utvidelser. Og en enum sier ikke nødvendigvis så mye mer enn en kode. Dokumentasjon er dog nødvendig. Det bør legges til rette for flere typer enn fødsels- og D-nummer. Hva med utenlandske?
+* vurdere type også for organisasjonsnummer. Da vil modellen kunne støtte også utenlandske.
+* vurdere om f.eks. offentlighetsvurdertDato trengs. Denne bør kuttes i den forenklede modellen da arkivet gjerne setter den automatisk. I Noark 4 var dette regulert via spesiell tilgangskode XX som sa "ikke vurdert ennå". Alt annet ga "er offentlighetsvurdert".
+* bruk av UUID i referanser vs. "initialer", ref. administrativ enhet. Det bør vurderes å bruke objektet Kode. Da kan enhet gis navn (beskrivelse) og kode. UUID er lite hensiktsmessig da denne ikke vil være støttet på tvers av systemer og er lite lesverdig. Koder i et hierarki er mer lesverdig, fantes allerede i Noark 3, men er i stadig mindre bruk i systemer der man velger i stedet for at man taster inn. Kandidat for referansegruppe?
 
 
 Eksempel
