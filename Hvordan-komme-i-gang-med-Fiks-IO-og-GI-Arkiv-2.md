@@ -15,5 +15,7 @@ Aktiver tjenesten Fiks IO og lag en konto for Fagsystem eller Arkivsystem.
 
 Arkivsystem bør velge at de støtter Gi Arkiv protokollen. Da vil andre kunne finne systemet om de søker etter det.
 
+## Utvikle integrasjon
+
 KS har laget klienter for java og .net. Teknisk informasjon om hvordan en lager integrasjon finnes her:
 https://ks-no.github.io/fiks-plattform/tjenester/fiksio/
