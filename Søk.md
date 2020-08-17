@@ -2,7 +2,7 @@
 # Eksempler på hvordan bruke søk - forutsetter Arkivsøkmodell
 
 
-``
+```C#
 
   void Søk_etter_sakstittel ()
         {
@@ -73,3 +73,4 @@
             //TODO - overføre melding via Fiks IO. 
             //Respons i vanlig arkivmelding-format. 
         }
+```
