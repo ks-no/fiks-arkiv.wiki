@@ -4,7 +4,7 @@
 
 ``
 
-void Søk_etter_sakstittel ()
+  void Søk_etter_sakstittel ()
         {
             //søk etter sakstittel
             var søk = new ArkivsøkModell();
