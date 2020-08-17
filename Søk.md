@@ -1,0 +1,69 @@
+       void Søk_etter_sakstittel ()
+        {
+            //søk etter sakstittel
+            var søk = new ArkivsøkModell();
+
+            søk.Parametre.Add(new Søkeparameter
+            {
+                Felt = "sakstittel",
+                Operator = "eq",
+                Verdi = "Test*"
+            });
+
+        }
+
+        void Søk_etter_journaldato()
+        {
+            //søk etter sakstittel
+            var søk = new ArkivsøkModell();
+            var parameter = new Søkeparameter
+            {
+                Felt = "journaldato",
+                Operator = "gt",
+                Verdi = "2019-01-01" //dato iht ISO 8601 - andre kan sikkert brukes https://www.iso.org/iso-8601
+            };
+
+            søk.Parametre.Add(parameter);
+
+        }
+
+        void Søk_i_datointervall()
+        {
+            //søk etter sakstittel
+            var søk = new ArkivsøkModell();
+            var parameter = new Søkeparameter
+            {
+                Felt = "journaldato",
+                Operator = "between",
+                Verdi = "2019-01-01 AND 2019-01-02" //dato iht ISO 8601 - andre kan sikkert brukes https://www.iso.org/iso-8601
+            };
+
+            søk.Parametre.Add(parameter);
+
+        }
+
+
+        void kombinertsøk()
+        {
+            //søk etter sakstittel
+            var søk = new ArkivsøkModell();
+
+            søk.Parametre.Add(new Søkeparameter
+            {
+                Felt = "journaldato",
+                Operator = "between",
+                Verdi = "2019-01-01 AND 2019-01-02" //dato iht ISO 8601 - andre kan sikkert brukes https://www.iso.org/iso-8601
+            });
+
+
+            søk.Parametre.Add(new Søkeparameter
+            {
+                Felt = "sakstittel",
+                Operator = "eq",
+                Verdi = "Test*"
+            });
+
+
+            //TODO - overføre melding via Fiks IO. 
+            //Respons i vanlig arkivmelding-format. 
+        }
