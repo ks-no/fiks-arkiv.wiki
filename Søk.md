@@ -2,7 +2,7 @@
 # Eksempler på hvordan bruke søk - forutsetter Arkivsøkmodell
 
 
-
+``
 
 void Søk_etter_sakstittel ()
         {
