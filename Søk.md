@@ -47,13 +47,17 @@
             søk.Parametre.Add(parameter);
 
         }
+```
 
+Eksempel på hvordan søk kan se ut med alle parametre:
 
-        void kombinertsøk()
+```C#
+        async void kombinertsøk()
         {
             //søk etter sakstittel
             var søk = new ArkivsøkModell();
-
+            søk.Skip = 0;
+            søk.Take = 100;
             søk.Parametre.Add(new Søkeparameter
             {
                 Felt = "journaldato",
@@ -69,8 +73,6 @@
                 Verdi = "Test*"
             });
 
-
-            //TODO - overføre melding via Fiks IO. 
-            //Respons i vanlig arkivmelding-format. 
+            var ret = await søk.UtførSøk();
         }
 ```
