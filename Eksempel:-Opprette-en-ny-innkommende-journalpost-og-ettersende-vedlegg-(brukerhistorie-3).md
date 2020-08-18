@@ -1,5 +1,6 @@
 Kommentarer:
 * hva er egentlig ref, saksid og saksreferanse i brukerhistorie 3? plassert riktig i meldingen?
+* arkivmelding mangler eksternNøkkel
 
 Eksempel
 ```csharp
