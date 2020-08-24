@@ -78,16 +78,21 @@ Eksempel på utgåendejournalpost.xml
 <arkivmelding xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.arkivverket.no/standarder/noark5/arkivmelding">
   <system>Fagsystem X</system>
   <meldingId>e4reke</meldingId>
-  <tidspunkt>2020-08-18T10:34:23.5812689+02:00</tidspunkt>
+  <tidspunkt>2020-08-24T13:41:22.0412248+02:00</tidspunkt>
   <antallFiler>2</antallFiler>
   <mappe xsi:type="saksmappe">
+    <tittel>Tittel mappe</tittel>
+    <referanseEksternNoekkel>
+      <fagsystem>Fagsystem X</fagsystem>
+      <noekkel>e4reke</noekkel>
+    </referanseEksternNoekkel>
     <registrering xsi:type="journalpost">
       <dokumentbeskrivelse>
         <dokumentstatus>F</dokumentstatus>
-        <tittel>Vedtak om startlån</tittel>
+        <tittel>Søknad om startlån</tittel>
         <tilknyttetRegistreringSom>H</tilknyttetRegistreringSom>
         <dokumentobjekt>
-          <referanseDokumentfil>vedtak.pdf</referanseDokumentfil>
+          <referanseDokumentfil>søknad.pdf</referanseDokumentfil>
         </dokumentobjekt>
       </dokumentbeskrivelse>
       <dokumentbeskrivelse>
@@ -98,31 +103,36 @@ Eksempel på utgåendejournalpost.xml
           <referanseDokumentfil>vedlegg.pdf</referanseDokumentfil>
         </dokumentobjekt>
       </dokumentbeskrivelse>
-      <tittel>Vedtak og vedtaksgrunnlag for vedtaket(Ref=e4reke, SakId=e4reke)</tittel>
+      <tittel>Startlån søknad(Ref=e4reke, SakId=e4reke)</tittel>
       <korrespondansepart>
         <korrespondanseparttype>EM</korrespondanseparttype>
-        <korrespondansepartNavn>Mons Mottaker</korrespondansepartNavn>
+        <korrespondansepartNavn>Test kommune</korrespondansepartNavn>
+        <organisasjonsnummer>
+          <organisasjonsnummer>123456789</organisasjonsnummer>
+        </organisasjonsnummer>
+        <postadresse>Startlån avd</postadresse>
+        <postadresse>Rådhusgate 1</postadresse>
+        <postnummer>3801</postnummer>
+        <poststed>Bø</poststed>
+      </korrespondansepart>
+      <korrespondansepart>
+        <korrespondanseparttype>EA</korrespondanseparttype>
+        <korrespondansepartNavn>Anita Søker</korrespondansepartNavn>
+        <foedselsnummer>
+          <foedselsnummer>12345678901</foedselsnummer>
+        </foedselsnummer>
         <postadresse>Gate 1</postadresse>
         <postnummer>3801</postnummer>
         <poststed>Bø</poststed>
       </korrespondansepart>
-      <korrespondansepart>
-        <korrespondanseparttype>EM</korrespondanseparttype>
-        <korrespondansepartNavn>Foretak Mottaker</korrespondansepartNavn>
-        <organisasjonsnummer>
-          <organisasjonsnummer>123456789</organisasjonsnummer>
-        </organisasjonsnummer>
-        <postadresse>Forretningsgate 1</postadresse>
-        <postnummer>3801</postnummer>
-        <poststed>Bø</poststed>
-        <kontaktperson>Kris Kontakt</kontaktperson>
-      </korrespondansepart>
-      <korrespondansepart>
-        <korrespondanseparttype>IA</korrespondanseparttype>
-        <korrespondansepartNavn>Sigve Saksbehandler</korrespondansepartNavn>
-        <saksbehandler>Sigve Saksbehandler</saksbehandler>
-      </korrespondansepart>
-      <journalposttype>U</journalposttype>
+      <referanseEksternNoekkel>
+        <fagsystem>Fagsystem X</fagsystem>
+        <noekkel>e4reke</noekkel>
+      </referanseEksternNoekkel>
+      <journalposttype>I</journalposttype>
+      <dokumentetsDato>2020-08-22</dokumentetsDato>
+      <mottattDato>2020-08-24T00:00:00+02:00</mottattDato>
+      <offentlighetsvurdertDato>2020-08-24</offentlighetsvurdertDato>
     </registrering>
   </mappe>
 </arkivmelding>
