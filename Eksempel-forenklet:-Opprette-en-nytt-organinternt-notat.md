@@ -1,5 +1,5 @@
 Kommentarer:
-* ekstern nøkkel på arkivmelding
+* ekstern nøkkel på arkivmelding (Fikset)
 * Med og uten oppfølging av notat?
 
 Eksempel
@@ -72,13 +72,17 @@ Eksempel på organinterntnotat.xml
 <arkivmelding xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.arkivverket.no/standarder/noark5/arkivmelding">
   <system>Fagsystem X</system>
   <meldingId>e4reke</meldingId>
-  <tidspunkt>2020-08-18T16:02:42.7819366+02:00</tidspunkt>
+  <tidspunkt>2020-08-24T13:47:41.5710282+02:00</tidspunkt>
   <antallFiler>1</antallFiler>
   <mappe xsi:type="saksmappe">
     <klasse>
       <klassifikasjonssystem>Søknadsreferanse</klassifikasjonssystem>
       <klasseID>9hs2ir</klasseID>
     </klasse>
+    <referanseEksternNoekkel>
+      <fagsystem>Fagsystem X</fagsystem>
+      <noekkel>e4reke</noekkel>
+    </referanseEksternNoekkel>
     <registrering xsi:type="journalpost">
       <dokumentbeskrivelse>
         <dokumentstatus>F</dokumentstatus>
@@ -99,6 +103,10 @@ Eksempel på organinterntnotat.xml
         <korrespondansepartNavn>Sigve Saksbehandler</korrespondansepartNavn>
         <saksbehandler>Sigve Saksbehandler</saksbehandler>
       </korrespondansepart>
+      <referanseEksternNoekkel>
+        <fagsystem>Fagsystem X</fagsystem>
+        <noekkel>e4reke</noekkel>
+      </referanseEksternNoekkel>
       <journalposttype>I</journalposttype>
     </registrering>
   </mappe>
