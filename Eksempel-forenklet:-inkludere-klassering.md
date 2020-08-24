@@ -119,7 +119,7 @@ Eksempel
 <arkivmelding xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.arkivverket.no/standarder/noark5/arkivmelding">
   <system>Fagsystem X</system>
   <meldingId>e4712424-883c-4068-9cb7-97ac679d7232</meldingId>
-  <tidspunkt>2020-06-26T13:09:18.4912905+02:00</tidspunkt>
+  <tidspunkt>2020-08-24T13:38:15.8314469+02:00</tidspunkt>
   <antallFiler>2</antallFiler>
   <mappe xsi:type="saksmappe">
     <tittel>Tittel mappe</tittel>
@@ -128,7 +128,7 @@ Eksempel
       <klasseID>0822-1/23</klasseID>
     </klasse>
     <klasse>
-      <klassifikasjonssystem>Fødselsnummer</klassifikasjonssystem>
+      <klassifikasjonssystem>Personnummer</klassifikasjonssystem>
       <klasseID>19085830948</klasseID>
       <tittel>Hans Hansen</tittel>
     </klasse>
@@ -137,6 +137,10 @@ Eksempel
       <klasseID>L3</klasseID>
       <tittel>Byggesaksbehandling</tittel>
     </klasse>
+    <referanseEksternNoekkel>
+      <fagsystem>Fagsystem X</fagsystem>
+      <noekkel>752f5e31-75e0-4359-bdcb-c612ba7a04eb</noekkel>
+    </referanseEksternNoekkel>
     <registrering xsi:type="journalpost">
       <dokumentbeskrivelse>
         <dokumentstatus>F</dokumentstatus>
@@ -181,10 +185,14 @@ Eksempel
         <korrespondansepartNavn>Oppmålingsetaten</korrespondansepartNavn>
         <administrativEnhet>Oppmålingsetaten</administrativEnhet>
       </korrespondansepart>
+      <referanseEksternNoekkel>
+        <fagsystem>Fagsystem X</fagsystem>
+        <noekkel>e4712424-883c-4068-9cb7-97ac679d7232</noekkel>
+      </referanseEksternNoekkel>
       <journalposttype>I</journalposttype>
-      <dokumentetsDato>2020-06-24</dokumentetsDato>
-      <mottattDato>2020-06-26T00:00:00+02:00</mottattDato>
-      <offentlighetsvurdertDato>2020-06-26</offentlighetsvurdertDato>
+      <dokumentetsDato>2020-08-22</dokumentetsDato>
+      <mottattDato>2020-08-24T00:00:00+02:00</mottattDato>
+      <offentlighetsvurdertDato>2020-08-24</offentlighetsvurdertDato>
     </registrering>
   </mappe>
 </arkivmelding>
