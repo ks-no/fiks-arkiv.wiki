@@ -107,7 +107,7 @@ Eksempel på organinterntnotat.xml
         <fagsystem>Fagsystem X</fagsystem>
         <noekkel>e4reke</noekkel>
       </referanseEksternNoekkel>
-      <journalposttype>I</journalposttype>
+      <journalposttype>N</journalposttype>
     </registrering>
   </mappe>
 </arkivmelding>
