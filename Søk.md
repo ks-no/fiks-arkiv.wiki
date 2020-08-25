@@ -18,6 +18,22 @@
 
         }
 
+
+        void Søk_etter_sakstitler()
+        {
+            //søk etter sakstittel
+            var søk = new ArkivsøkModell();
+
+            søk.Parametre.Add(new Søkeparameter
+            {
+                Felt = "sakstittel",
+                Operator = OperatorType.inlist,
+                StringVerdi = new List<string>() { "Test", "Best" }
+            });
+
+        }
+
+
         void Søk_etter_journaldato()
         {
             
