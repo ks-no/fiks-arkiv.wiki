@@ -1,5 +1,5 @@
 Kommentarer:
-* TODO
+* sluttbrukerIdentifikator håndtering ?  opprettetAv og arkivertAv
 
 Eksempel
 ```csharp
