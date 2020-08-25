@@ -46,7 +46,7 @@
                     new DateTime(2010, 10, 1),
                     new DateTime(2010, 10, 2)
                 }
-        };
+            };
 
             søk.Parametre.Add(parameter);
 
