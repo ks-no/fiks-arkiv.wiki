@@ -4,7 +4,7 @@
 
 ```C#
 
-  void Søk_etter_sakstittel ()
+       void Søk_etter_sakstittel ()
         {
             //søk etter sakstittel
             var søk = new ArkivsøkModell();
@@ -12,9 +12,9 @@
             søk.Parametre.Add(new Søkeparameter
             {
                 Felt = "sakstittel",
-                Operator = "eq",
-                Verdi = "Test*"
-            });
+                Operator = OperatorType.equal,
+                StringVerdi  = new List<string>(){"Test"}
+            }) ;
 
         }
 
