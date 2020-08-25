@@ -82,19 +82,24 @@ Eksempel på hvordan søk kan se ut med alle parametre:
             søk.Skip = 0;
             søk.Take = 100;
             søk.Parametre.Add(new Søkeparameter
+            new Søkeparameter
             {
                 Felt = "journaldato",
-                Operator = "between",
-                Verdi = "2019-01-01 AND 2019-01-02" //dato iht ISO 8601 - andre kan sikkert brukes https://www.iso.org/iso-8601
+                Operator = OperatorType.between,
+                DatoVerdi = new List<DateTime>()
+                {
+                    new DateTime(2010, 10, 1),
+                    new DateTime(2010, 10, 2)
+                }
             });
 
 
             søk.Parametre.Add(new Søkeparameter
             {
                 Felt = "sakstittel",
-                Operator = "eq",
-                Verdi = "Test*"
-            });
+                Operator = OperatorType.equal,
+                StringVerdi  = new List<string>(){"Test"}
+            }) ;
 
             var ret = await søk.UtførSøk();
         }
