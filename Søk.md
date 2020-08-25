@@ -35,14 +35,18 @@
 
         void Søk_i_datointervall()
         {
-            //søk etter sakstittel
+            //søk i datointervall
             var søk = new ArkivsøkModell();
             var parameter = new Søkeparameter
             {
                 Felt = "journaldato",
-                Operator = "between",
-                Verdi = "2019-01-01 AND 2019-01-02" //dato iht ISO 8601 - andre kan sikkert brukes https://www.iso.org/iso-8601
-            };
+                Operator = OperatorType.between,
+                DatoVerdi = new List<DateTime>()
+                {
+                    new DateTime(2010, 10, 1),
+                    new DateTime(2010, 10, 2)
+                }
+        };
 
             søk.Parametre.Add(parameter);
 
