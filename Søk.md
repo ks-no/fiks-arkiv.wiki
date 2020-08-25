@@ -20,13 +20,16 @@
 
         void Søk_etter_journaldato()
         {
-            //søk etter sakstittel
+            
             var søk = new ArkivsøkModell();
             var parameter = new Søkeparameter
             {
                 Felt = "journaldato",
-                Operator = "gt",
-                Verdi = "2019-01-01" //dato iht ISO 8601 - andre kan sikkert brukes https://www.iso.org/iso-8601
+                Operator = OperatorType.greaterthan,
+                DatoVerdi = new List<DateTime>()
+                {
+                    new DateTime(2010, 10, 1)
+                }
             };
 
             søk.Parametre.Add(parameter);
