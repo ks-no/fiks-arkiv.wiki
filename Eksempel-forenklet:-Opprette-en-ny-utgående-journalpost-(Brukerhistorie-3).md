@@ -4,7 +4,7 @@ Kommentarer:
 Eksempel
 ```csharp
             //Fagsystem definerer ønsket struktur
-            ArkivmeldingForenkletUtgaaende utg = new ArkivmeldingForenkletUtgaaende
+                 ArkivmeldingForenkletUtgaaende utg = new ArkivmeldingForenkletUtgaaende
             {
                 sluttbrukerIdentifikator = "9hs2ir",
                 nyUtgaaendeJournalpost = new UtgaaendeJournalpost()
@@ -22,8 +22,8 @@ Eksempel
             utg.nyUtgaaendeJournalpost.tittel = "Vedtak og vedtaksgrunnlag for vedtaket(Ref=e4reke, SakId=e4reke)";
             utg.nyUtgaaendeJournalpost.referanseEksternNøkkel = new EksternNøkkel
             {
-                fagsystem = "Fagsystem X",
-                nøkkel = "e4reke"
+                fagsystem = "SvarUt.forsendelseId",
+                nøkkel = "BBBBBB-BBBB-CCCC-BBBB-BBBBBBBBB"
             };
 
             utg.nyUtgaaendeJournalpost.internAvsender = new List<KorrespondansepartIntern>
@@ -38,10 +38,15 @@ Eksempel
             {
                 new Korrespondansepart() {
                     navn = "Mons Mottaker",
+                    personid = new Personidentifikator() { personidentifikatorType = "F",  personidentifikatorNr = "12345678901"},
                     postadresse = new EnkelAdresse() {
                         adresselinje1 = "Gate 1",
+                        adresselinje2 = "Andre adresselinje",
+                        adresselinje3 = "Tredje adresselinje",
                         postnr = "3801",
-                        poststed = "Bø" }
+                        poststed = "Bø" },
+                    forsendelsemåte = "SvarUt",
+                    deresReferanse = "SvarUt.forsendelseId - BBBBBB-BBBB-CCCC-BBBB-BBBBBBBBBB"
                 },
                 new Korrespondansepart() {
                     navn = "Foretak Mottaker",
@@ -52,7 +57,9 @@ Eksempel
                     postadresse = new EnkelAdresse() {
                         adresselinje1 = "Forretningsgate 1",
                         postnr = "3801",
-                        poststed = "Bø" }
+                        poststed = "Bø" },
+                    forsendelsemåte = "SvarUt",
+                    deresReferanse = "SvarUt.forsendelseId - AAAAAAA-AAAA-AAAA-AAAA-AAAAAAAAAAAA"
                 }
             };
 
@@ -76,23 +83,24 @@ Eksempel på utgåendejournalpost.xml
 
 <?xml version="1.0" encoding="utf-16"?>
 <arkivmelding xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.arkivverket.no/standarder/noark5/arkivmelding">
-  <system>Fagsystem X</system>
-  <meldingId>e4reke</meldingId>
-  <tidspunkt>2020-08-24T13:41:22.0412248+02:00</tidspunkt>
+  <system>SvarUt.forsendelseId</system>
+  <meldingId>BBBBBB-BBBB-CCCC-BBBB-BBBBBBBBB</meldingId>
+  <tidspunkt>2020-08-25T11:32:40.3079733+02:00</tidspunkt>
   <antallFiler>2</antallFiler>
   <mappe xsi:type="saksmappe">
-    <tittel>Tittel mappe</tittel>
     <referanseEksternNoekkel>
       <fagsystem>Fagsystem X</fagsystem>
       <noekkel>e4reke</noekkel>
     </referanseEksternNoekkel>
     <registrering xsi:type="journalpost">
+      <opprettetAv>9hs2ir</opprettetAv>
+      <arkivertAv>9hs2ir</arkivertAv>
       <dokumentbeskrivelse>
         <dokumentstatus>F</dokumentstatus>
-        <tittel>Søknad om startlån</tittel>
+        <tittel>Vedtak om startlån</tittel>
         <tilknyttetRegistreringSom>H</tilknyttetRegistreringSom>
         <dokumentobjekt>
-          <referanseDokumentfil>søknad.pdf</referanseDokumentfil>
+          <referanseDokumentfil>vedtak.pdf</referanseDokumentfil>
         </dokumentobjekt>
       </dokumentbeskrivelse>
       <dokumentbeskrivelse>
@@ -103,36 +111,44 @@ Eksempel på utgåendejournalpost.xml
           <referanseDokumentfil>vedlegg.pdf</referanseDokumentfil>
         </dokumentobjekt>
       </dokumentbeskrivelse>
-      <tittel>Startlån søknad(Ref=e4reke, SakId=e4reke)</tittel>
+      <tittel>Vedtak og vedtaksgrunnlag for vedtaket(Ref=e4reke, SakId=e4reke)</tittel>
       <korrespondansepart>
         <korrespondanseparttype>EM</korrespondanseparttype>
-        <korrespondansepartNavn>Test kommune</korrespondansepartNavn>
-        <organisasjonsnummer>
-          <organisasjonsnummer>123456789</organisasjonsnummer>
-        </organisasjonsnummer>
-        <postadresse>Startlån avd</postadresse>
-        <postadresse>Rådhusgate 1</postadresse>
-        <postnummer>3801</postnummer>
-        <poststed>Bø</poststed>
-      </korrespondansepart>
-      <korrespondansepart>
-        <korrespondanseparttype>EA</korrespondanseparttype>
-        <korrespondansepartNavn>Anita Søker</korrespondansepartNavn>
+        <korrespondansepartNavn>Mons Mottaker</korrespondansepartNavn>
         <foedselsnummer>
           <foedselsnummer>12345678901</foedselsnummer>
         </foedselsnummer>
         <postadresse>Gate 1</postadresse>
+        <postadresse>Andre adresselinje</postadresse>
+        <postadresse>Tredje adresselinje</postadresse>
         <postnummer>3801</postnummer>
         <poststed>Bø</poststed>
+        <deresReferanse>SvarUt.forsendelseId - BBBBBB-BBBB-CCCC-BBBB-BBBBBBBBBB</deresReferanse>
+        <forsendelsesmaate>SvarUt</forsendelsesmaate>
+      </korrespondansepart>
+      <korrespondansepart>
+        <korrespondanseparttype>EM</korrespondanseparttype>
+        <korrespondansepartNavn>Foretak Mottaker</korrespondansepartNavn>
+        <organisasjonsnummer>
+          <organisasjonsnummer>123456789</organisasjonsnummer>
+        </organisasjonsnummer>
+        <postadresse>Forretningsgate 1</postadresse>
+        <postnummer>3801</postnummer>
+        <poststed>Bø</poststed>
+        <kontaktperson>Kris Kontakt</kontaktperson>
+        <deresReferanse>SvarUt.forsendelseId - AAAAAAA-AAAA-AAAA-AAAA-AAAAAAAAAAAA</deresReferanse>
+        <forsendelsesmaate>SvarUt</forsendelsesmaate>
+      </korrespondansepart>
+      <korrespondansepart>
+        <korrespondanseparttype>IA</korrespondanseparttype>
+        <korrespondansepartNavn>Sigve Saksbehandler</korrespondansepartNavn>
+        <saksbehandler>Sigve Saksbehandler</saksbehandler>
       </korrespondansepart>
       <referanseEksternNoekkel>
-        <fagsystem>Fagsystem X</fagsystem>
-        <noekkel>e4reke</noekkel>
+        <fagsystem>SvarUt.forsendelseId</fagsystem>
+        <noekkel>BBBBBB-BBBB-CCCC-BBBB-BBBBBBBBB</noekkel>
       </referanseEksternNoekkel>
-      <journalposttype>I</journalposttype>
-      <dokumentetsDato>2020-08-22</dokumentetsDato>
-      <mottattDato>2020-08-24T00:00:00+02:00</mottattDato>
-      <offentlighetsvurdertDato>2020-08-24</offentlighetsvurdertDato>
+      <journalposttype>U</journalposttype>
     </registrering>
   </mappe>
 </arkivmelding>
