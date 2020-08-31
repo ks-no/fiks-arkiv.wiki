@@ -18,7 +18,6 @@
 
         }
 
-
         void Søk_etter_sakstitler()
         {
             //søk etter sakstittel
@@ -71,6 +70,10 @@
 
         }
 ```
+Pseudo sql
+Select where sakstittel = 'Test'
+Select where sakstittel in ('Test',"Best')
+Select where journaldato >"2020-10-1"
 
 Eksempel på hvordan søk kan se ut med alle parametre:
 
@@ -104,3 +107,5 @@ Eksempel på hvordan søk kan se ut med alle parametre:
             var ret = await søk.UtførSøk();
         }
 ```
+Pseudo sql 
+Select where (journaldato >= '2020-10-1' and journaldato < '2020-20-2') and(sakstittel = 'Test')
