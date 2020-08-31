@@ -69,11 +69,13 @@
             søk.Parametre.Add(parameter);
 
         }
-```
 Pseudo sql
 Select where sakstittel = 'Test'
 Select where sakstittel in ('Test',"Best')
 Select where journaldato >"2020-10-1"
+Select where (journaldato >= '2020-10-1' and journaldato < '2020-20-2')
+```
+
 
 Eksempel på hvordan søk kan se ut med alle parametre:
 
