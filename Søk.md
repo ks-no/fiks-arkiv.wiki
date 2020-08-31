@@ -108,6 +108,6 @@ Eksempel på hvordan søk kan se ut med alle parametre:
 
             var ret = await søk.UtførSøk();
         }
-```
 Pseudo sql 
 Select where (journaldato >= '2020-10-1' and journaldato < '2020-20-2') and(sakstittel = 'Test')
+```
