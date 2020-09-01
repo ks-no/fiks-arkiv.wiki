@@ -4,6 +4,8 @@ Avklaringspunkter
 
 Kommentarer:
 * Ragnar Sturtzel Synkronisering av brukere: En mulighet er å basere seg på objektet kode der beskrivelsen er navnet, koden er ID-en. En systemID er neppe felles på tvers. Initialer er fra gammelt av brukt for å identifisere (også i Noark 3), lenge også brukt for å logge inn. Men nå er e-postadresser i ferd med å ta over som identifikator. Ikke lett dette, tema for referansegruppen?
+* Ragnar Sturtzel eInnsyn krever at personnavn skal tagges. Hvis det er fødselsnummer på en korrespondansepart er det mulig å fange det opp. Men hva hvis det ikke er dette?
+* Ragnar Sturtzel Hvordan adresseres personer og organisasjoner med utenlandske ID-er?
 
 ![](https://github.com/Arkitektum/fiks.io.fagsystem.arkiv.sample/blob/master/ks.fiks.io.fagsystem.arkiv.sample/doc/datamodellforenklet.png)
 
