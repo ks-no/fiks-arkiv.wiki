@@ -137,3 +137,22 @@ Eksempel på innkommendejournalpost.xml
   </registrering>
 </arkivmelding>
 ```
+
+Eksempel på returmelding fra arkivet kvittering.xml
+```xml
+<?xml version="1.0" encoding="utf-16"?>
+<arkivmelding xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.arkivverket.no/standarder/noark5/arkivmelding">
+  <tidspunkt>2020-09-29T11:09:19.0873663+02:00</tidspunkt>
+  <antallFiler>0</antallFiler>
+  <mappe xsi:type="saksmappe">
+    <systemID>758cc553-9c4d-4115-8493-9a112b6b1d9e</systemID>
+    <registrering xsi:type="journalpost">
+      <systemID>33b171de-43b5-4f02-9c4f-3f1eb8280d84</systemID>
+      <journalaar>2020</journalaar>
+      <journalsekvensnummer>748936485</journalsekvensnummer>
+    </registrering>
+    <saksaar>2020</saksaar>
+    <sakssekvensnummer>835501568</sakssekvensnummer>
+  </mappe>
+</arkivmelding>
+```
