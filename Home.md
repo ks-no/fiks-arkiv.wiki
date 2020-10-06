@@ -4,7 +4,7 @@ Hva er sak, registrering, mappe, journalpost osv...
 
 Valgt infrastruktur
 
-Grunnleggende prinsipper for grensesnittet. FLYT, 
+Grunnleggende prinsipper for grensesnittet. FLYT, - Idar
 
 Link til Gjennomgang av ulike brukstilfeller.
 
