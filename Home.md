@@ -20,7 +20,7 @@ Noark 5 er dokumentert her: [Noark 5-standarden](https://www.arkivverket.no/forv
 
 Grunnleggende prinsipper for grensesnittet. FLYT, - Idar
 
-Link til Gjennomgang av ulike brukstilfeller. - Mal For brukstilfelle - Arne.
+Link til Gjennomgang av ulike brukstilfeller. - Mal For brukstilfelle - Arne.[Brukstilfeller](https://github.com/ks-no/gi-arkiv-2.0/wiki/Brukstilfeller)
 
 Meldingsprotokollen- med meldinger og klient bibliotek - Tor kjetil
 
