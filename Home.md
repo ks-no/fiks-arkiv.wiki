@@ -28,7 +28,7 @@ GI Arkiv bruker en meldingstjeneste som Fiks IO til å sende meldinger aynkront 
 Siden hver bruker av Fiks IO kopler opp til Fiks IO som står sentralt, vil det kun være nødvendig med åpning mot Fiks IO for alle som bruker GI Arkiv.
 
 ### Tilgangskontroll
-Hvert system må autentisere seg for å få tilgang til en konto i Fiks IO. Hver konto kan velge hvilken andre kontoer den vil motta meldinger fra. Autentisering forehår med maskinporten og Fiks autentisering. se https://ks-no.github.io for mer detaljer. 
+Hvert system må autentisere seg for å få tilgang til en konto i Fiks IO. Hver konto kan velge hvilken andre kontoer den vil motta meldinger fra. Autentisering foregår med maskinporten og Fiks autentisering. se https://ks-no.github.io for mer detaljer. 
 
 ### Asynkrone meldinger
 GI Arkiv vil ha asynkrone meldinger, detter betyr at meldingene kan komme fram en tilfeldig tid i framtida. En bør sette fornuftige Time to live verdier på meldinger. Hvis en søker etter data vil kanskje 10-30s være en fornuftig timeout, mens arkviering av f.eks en journalpost kan ta 3 dager. Hvis en setter Time to live høgt kan systemer gå ned og komme opp igjen før den utfører oppgaven. Fiks IO garanterer heller ikke at meldingen kommer fram, så klienten må da ha en egen sjekk på om det er komt svar og eventuelt prøve på nytt hvis det er fornuftig.
