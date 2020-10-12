@@ -1,4 +1,31 @@
-Brukerhistorier
+# Brukerhistorier
+
+## Mal for brukstilfelle
+
+Overskrift
+
+Tekstlig beskrivelse av brukstilfelle med eventuelle forutsettninger.
+
+Detaljert beskrivelse av brukstilfelle
+
+Link til eksempelkode
+
+Eksempel
+
+Finn areal for rektangel
+
+Beregner areal for et rektangel. Bruker angir lengde og bredde programmet finner areal og viser dette.
+
+1)Bruker angir lengde 
+2)Bruker angir bredde
+3)Programmet beregner areal som lengde multiplisert med bredde
+4)programmet skriver resultatet
+
+
+
+
+
+
 
 1)Isy WinMap oppmålingsdialog
 Gjør ikke noe i fagsystemet
@@ -28,6 +55,7 @@ Gjør ikke noe i fagsystemet
 13)Hente frem et dokument fra arkiv
 
 14)Hente restanseliste og liste under arbeid fra fagsystem
+Bør utgå fra GI Arkiv og heller inngå i GI Sak
 
 15)Abonere på endrinegr i mappe eller arkivdel
 
