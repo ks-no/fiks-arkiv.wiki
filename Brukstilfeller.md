@@ -21,7 +21,7 @@ Beregner areal for et rektangel. Bruker angir lengde og bredde programmet finner
 3)Programmet beregner areal som lengde multiplisert med bredde
 4)programmet skriver resultatet
 
-Eksemplekode 
+Eksemplekode [Eksempel](https://github.com/ks-no/gi-arkiv-2.0/wiki/Finn-areal-eksemplekode)
 
 
 
