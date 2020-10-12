@@ -33,7 +33,8 @@ Hvert system må autentisere seg for å få tilgang til en konto i Fiks IO. Hver
 ### Asynkrone meldinger
 GI Arkiv vil ha asynkrone meldinger, detter betyr at meldingene kan komme fram en tilfeldig tid i framtida. En bør sette fornuftige Time to live verdier på meldinger. Hvis en søker etter data vil kanskje 10-30s være en fornuftig timeout, mens arkviering av f.eks en journalpost kan ta 3 dager. Hvis en setter Time to live høgt kan systemer gå ned og komme opp igjen før den utfører oppgaven. Fiks IO garanterer heller ikke at meldingen kommer fram, så klienten må da ha en egen sjekk på om det er komt svar og eventuelt prøve på nytt hvis det er fornuftig.
 
-
+### Protokoll versjoner
+Protokollen er versjonert, hvis du lurer på hvilken protokollversjon mottaker støtter kan en sjekke dette i FiksIO konto katalogen.
 
 Link til Gjennomgang av ulike brukstilfeller. - Mal For brukstilfelle - Arne.[Brukstilfeller](https://github.com/ks-no/gi-arkiv-2.0/wiki/Brukstilfeller)
 
