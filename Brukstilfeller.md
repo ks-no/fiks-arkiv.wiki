@@ -53,6 +53,8 @@ Dersom eksisterende sak kan brukes
 1. 1. Opprett ny journalpost med NyJournalpost(Journalpost)
 1. 1. Opprett nytt dokument med NyDokument(dokument)
 
+[Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/wiki/ISY-ProAktiv-eksempelkode)
+
 ## 5)Arkivering fra Elements eByggesak
 
 ## 6)KS svarinn Mottak
@@ -74,7 +76,7 @@ Dersom eksisterende sak kan brukes
 ## 14)Hente restanseliste og liste under arbeid fra fagsystem
 Bør utgå fra GI Arkiv og heller inngå i GI Sak
 
-## 15)Abonere på endrinegr i mappe eller arkivdel
+## 15)Abonere på endringer i mappe eller arkivdel
 
 ## 16)fagsystem vil erstatte en registrering
 
