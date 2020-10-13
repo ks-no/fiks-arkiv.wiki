@@ -40,11 +40,9 @@ Asynkron meldingsutveksling medfører at avsender må håndtere at sendte meldin
 
 ![](https://ezzwuq.am.files.1drv.com/y4poS4_JKq0VJpQmpkiLu9hZfX1lPWZsvyx8jXTDcPujM9eSRJsf-Lj_IyRNxyv5lol5px_lZ4ea3yaYVDzwggZXVGxfXU7qBHexwU0oY4GDR7cRL8aVfUVvC75Y2YulqV-BjNhbAmWiYLECE1d3rhNfNeWyeUmBsEsEdmGRer3QEv7uV1rRPUO1zRn7UYxrz-NNTJ8pvqvTEuxpWZQNNwcRw/GeoIntegrasjon-overordnet.png)
 
-![Overordnet arkitektur](https://ezzwuq.am.files.1drv.com/y4poS4_JKq0VJpQmpkiLu9hZfX1lPWZsvyx8jXTDcPujM9eSRJsf-Lj_IyRNxyv5lol5px_lZ4ea3yaYVDzwggZXVGxfXU7qBHexwU0oY4GDR7cRL8aVfUVvC75Y2YulqV-BjNhbAmWiYLECE1d3rhNfNeWyeUmBsEsEdmGRer3QEv7uV1rRPUO1zRn7UYxrz-NNTJ8pvqvTEuxpWZQNNwcRw/GeoIntegrasjon-overordnet.png)
-
 GeoIntegrasjon 2.0 vil ha meldinger både for arkivering og spørring mot arkivet. For avsendersystem som ikke har behov for å sende all informasjon en komplett arkivmelding inneholder vil det utvikles forenklede klienter som fyller ut nødvendige felter for å skape en gyldig arkivmelding. 
 
-Fiks IO er en kanal for sikker maskin-til-maskin integrasjon. Denne kanalen kan benyttes for å bygge prosesser på tvers av systemer og organisasjoner, for eksempel når et fagsystem skal arkivere et dokument i et arkivsystem eller spørre om informasjon som er lagret i et annet system. Dokumentasjon for hvordan du kommer i gang med FIKS IO finnes [her] (https://ks-no.github.io/fiks-plattform/tjenester/fiksio/).
+Fiks IO er en kanal for sikker maskin-til-maskin integrasjon. Denne kanalen kan benyttes for å bygge prosesser på tvers av systemer og organisasjoner, for eksempel når et fagsystem skal arkivere et dokument i et arkivsystem eller spørre om informasjon som er lagret i et annet system. Dokumentasjon for hvordan du kommer i gang med FIKS IO finnes [her](https://ks-no.github.io/fiks-plattform/tjenester/fiksio/).
 
 
 ### GeoIntegrasjon 2.0 - eFormidling
