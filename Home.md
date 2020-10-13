@@ -28,7 +28,27 @@ Noarks datamodell er hierarkisk med fire nivåer over mappe. Disse inngår dels 
 
 **Klasse** er selve arkivkoden som i et eiendomsarkiv normalt er gårdsnummer/bruksnummer, evt. kommunenummer-gårdsnummer/bruksnummer. I et emne-/funksjonsordnet arkiv kan det være en kode som A40, 001 eller 2.5.13. En saksmappe vil normalt ha en primær klasse som inngår i hierarkiet, men kan også ha sekundære klasser. I GeoIntegrasjon brukes objektet klasse knyttet til (saks-)mappe som inneholder informasjon om både klassifikasjonssystemet og klassen. Mappen kan ha flere klasser. Den første er da den primære og er den som styrer ordningen inn i arkivdelen, men de øvrige er tilleggsinformasjon.
 
-## Valgt infrastruktur - Espen
+## Valgt infrastruktur
+
+GeoIntegrasjon 2.0 baserer seg på asynkron meldingsutveksling. Dette vil si at avsender ikke kan forvente at det vil utføres en handling på bakgrunn av sendt melding med det samme, men at handlingen vil skje en gang i fremtiden.
+
+Asynkron meldingsutveksling medfører at avsender må håndtere at sendte meldinger ikke nødvendigvis blir utført med en gang, men at man får svar på meldingen på et senere tidspunkt. Det vil være 4 mulige utfall av en melding:
+- Svar som bekrefter at handlingen meldingen skulle utføre var vellykket
+- Svar som inneholder en feilmelding
+- Meldingens levetid utløper (TTL). Avsender må avgjøre om dette håndteres med re-sending eller på annen måte
+- Du får svar som sier at meldingen er mottatt, men mangler bekreftelse på at handlingen ble utført. Gitt at mottaker har bekreftet å mottatt meldingen er ansvaret for handling nå overført til mottaker. 
+
+![](https://ezzwuq.am.files.1drv.com/y4poS4_JKq0VJpQmpkiLu9hZfX1lPWZsvyx8jXTDcPujM9eSRJsf-Lj_IyRNxyv5lol5px_lZ4ea3yaYVDzwggZXVGxfXU7qBHexwU0oY4GDR7cRL8aVfUVvC75Y2YulqV-BjNhbAmWiYLECE1d3rhNfNeWyeUmBsEsEdmGRer3QEv7uV1rRPUO1zRn7UYxrz-NNTJ8pvqvTEuxpWZQNNwcRw/GeoIntegrasjon-overordnet.png)
+
+GeoIntegrasjon 2.0 vil ha meldinger både for arkivering og spørring mot arkivet. For avsendersystem som ikke har behov for å sende all informasjon en komplett arkivmelding inneholder vil det utvikles forenklede klienter som fyller ut nødvendige felter for å skape en gyldig arkivmelding. 
+
+Fiks IO er en kanal for sikker maskin-til-maskin integrasjon. Denne kanalen kan benyttes for å bygge prosesser på tvers av systemer og organisasjoner, for eksempel når et fagsystem skal arkivere et dokument i et arkivsystem eller spørre om informasjon som er lagret i et annet system. Dokumentasjon for hvordan du kommer i gang med FIKS IO finnes [her] (https://ks-no.github.io/fiks-plattform/tjenester/fiksio/).
+
+
+### GeoIntegrasjon 2.0 - eFormidling
+Arkivmeldingene som sendes er standardisert for å kunne sendes mellom GeoIntegrasjon og eFormidling uten at det er nødvendig å mappe mellom forskjellige formater underveis. Dette gjør at en statlig virksomhet kan sende en arkivmelding via sitt integrasjonspunkt til en kommunal varsomhets GeoIntegrasjon2.0 mottak via FIKS IO som vist i modellen under
+
+![](https://ezzzuq.am.files.1drv.com/y4pHVecTWRc0MKKkWqSknGytvvZG8LoNZI6AMpU63p6p11_ug3zuUQduWowiK0kTpQGBfncfVwuErjAn7KpCb7OYxJwq-0Tim_x4GNkeABMH5XlQtKXze-tAKTHE7SLKOIGandcUgakCFLohiKK33Yf1ZD_GS_eQAoqcwYVvHV81FJ55e9xOV4ABhlJG9jdmf6Tus-cPPCQr3u_KneUOzvxGw/GeoIntegrasjon-%20eFormidling.png)
 
 ## GI Arkiv prinsipper
 
