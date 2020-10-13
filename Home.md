@@ -38,7 +38,7 @@ Asynkron meldingsutveksling medfører at avsender må håndtere at sendte meldin
 - Meldingens levetid utløper (TTL). Avsender må avgjøre om dette håndteres med re-sending eller på annen måte
 - Du får svar som sier at meldingen er mottatt, men mangler bekreftelse på at handlingen ble utført. Gitt at mottaker har bekreftet å mottatt meldingen er ansvaret for handling nå overført til mottaker. 
 
-![](https://ezzwuq.am.files.1drv.com/y4poS4_JKq0VJpQmpkiLu9hZfX1lPWZsvyx8jXTDcPujM9eSRJsf-Lj_IyRNxyv5lol5px_lZ4ea3yaYVDzwggZXVGxfXU7qBHexwU0oY4GDR7cRL8aVfUVvC75Y2YulqV-BjNhbAmWiYLECE1d3rhNfNeWyeUmBsEsEdmGRer3QEv7uV1rRPUO1zRn7UYxrz-NNTJ8pvqvTEuxpWZQNNwcRw/GeoIntegrasjon-overordnet.png)
+![](https://ezzwuq.am.files.1drv.com/y4mWyYWe79WHYpmhLHSejZtLOgZq1lDBse8H4kuOjnLAln9j76KQ55KacJGaIWhAwcaBBv6m0xg-Fo4kqpr6GQFi2Vh17vZoqYVewDSE99DNJCtZ7eqzfGTex-a0I1VxmklYABdeA7Z8sjLjlq7C_yvYzsT9fOUUtNOkRSv7gt8iKl3459cR0F7qSeZAOoNdASyEm1lo1qbp007okgZ6j7ZMw)
 
 GeoIntegrasjon 2.0 vil ha meldinger både for arkivering og spørring mot arkivet. For avsendersystem som ikke har behov for å sende all informasjon en komplett arkivmelding inneholder vil det utvikles forenklede klienter som fyller ut nødvendige felter for å skape en gyldig arkivmelding. 
 
