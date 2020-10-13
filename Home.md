@@ -16,6 +16,8 @@ Noark 5 er dokumentert her: [Noark 5-standarden](https://www.arkivverket.no/forv
 
 **Dokumentobjekt** inneholder info om "filer". En dokumentbeskrivelse kan ha mange dokumentobjekt: Utkast arkivert og versjonert, formatvarianter som formater for tekstbehandling og visning, sladdet versjon m.m.
 
+## Øvrige hovedobjekter i Noark 5
+
 Noarks datamodell er hierarkisk med fire nivåer over mappe. Disse inngår dels som referanser fra mappe/saksmappe i GeoIntegrasjon:
 
 **Arkiv** er øverste nivå og samler alt som en organisasjon arkiverer.
