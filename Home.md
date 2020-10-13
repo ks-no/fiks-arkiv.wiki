@@ -48,7 +48,7 @@ Fiks IO er en kanal for sikker maskin-til-maskin integrasjon. Denne kanalen kan 
 ### GeoIntegrasjon 2.0 - eFormidling
 Arkivmeldingene som sendes er standardisert for å kunne sendes mellom GeoIntegrasjon og eFormidling uten at det er nødvendig å mappe mellom forskjellige formater underveis. Dette gjør at en statlig virksomhet kan sende en arkivmelding via sitt integrasjonspunkt til en kommunal varsomhets GeoIntegrasjon2.0 mottak via FIKS IO som vist i modellen under
 
-![](https://ezzzuq.am.files.1drv.com/y4pHVecTWRc0MKKkWqSknGytvvZG8LoNZI6AMpU63p6p11_ug3zuUQduWowiK0kTpQGBfncfVwuErjAn7KpCb7OYxJwq-0Tim_x4GNkeABMH5XlQtKXze-tAKTHE7SLKOIGandcUgakCFLohiKK33Yf1ZD_GS_eQAoqcwYVvHV81FJ55e9xOV4ABhlJG9jdmf6Tus-cPPCQr3u_KneUOzvxGw/GeoIntegrasjon-%20eFormidling.png)
+![](https://ezzzuq.am.files.1drv.com/y4mftMDZkavuac9m7cLYhGpkDvY3kO8GGvK5h6UqwOqsZJISefSeHwmHL4zSK1FGmv6KaBjcmsL0kJSU2lIg_WuuKRDiYEBHCviCX5-_NoKIHCIkn157Wc-UlmRlev5SHpSpadWxCMmHkQlpgM6dbCT2ZouHz1fy8Aps2GgIg2B-EMIZ0EANof58oJh3Jn0vFgwIBwBEPABUxEtB1qpcX7u6A)
 
 ## GI Arkiv prinsipper
 
