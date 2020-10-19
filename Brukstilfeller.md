@@ -53,13 +53,14 @@ Dersom eksisterende sak kan brukes
 1. 1. Opprett ny journalpost med NyJournalpost(Journalpost)
 1. 1. Opprett nytt dokument med NyDokument(dokument)
 
-[Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/wiki/ISY-ProAktiv-eksempelkode)[Eksemplel direkte git link](https://github.com/ks-no/gi-arkiv-2.0/blob/9400ff26097998a282c7627d997bcdf8d18b4f28/dotnet-source/ks.fiks.io.arkivintegrasjon.tests/UnitTestBrukerhistorie7Oppmalingsdialog.cs#L1-L76)
+[Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/wiki/ISY-ProAktiv-eksempelkode)
 
 ## 5)Arkivering fra Elements eByggesak
 
 ## 6)KS svarinn Mottak
 
 ## 7)Knytte dokumenter på en sak i arkivet til en sak i fagsystemet
+[Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/blob/9400ff26097998a282c7627d997bcdf8d18b4f28/dotnet-source/ks.fiks.io.arkivintegrasjon.tests/UnitTestBrukerhistorie7Oppmalingsdialog.cs#L1-L76)
 
 ## 8)Ekspedering - Sende dokumenter produsert i fagsystem via SvarUt
 
