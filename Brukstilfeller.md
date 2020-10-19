@@ -60,17 +60,57 @@ Dersom eksisterende sak kan brukes
 ## 6)KS svarinn Mottak
 
 ## 7)Knytte dokumenter på en sak i arkivet til en sak i fagsystemet
+Starter på denne måten: Søker frem alle dokumenter fra arkiv som er knyttet til en sak. Velger dokumenter som skal knyttes til og hvilken type dokumenter det er snakk om. Søknad kartskisse med mer.
+
+1. Oppmålingsdialog sjekker Fiks IO katalogen for å finne konto meldinger skal sendes til
+1. Oppmålingsdialog henter alle dokumenter for saken
+1. For alle dokumenter sjekkes det om ekstern id er en id til et dokument som er blitt produsert i fagsystemet
+1. Hvis dokumentet ikke er produsert i Oppmålingsdialog vises det i ei liste
+1. 1. Bruker velger hvilke dokumenter som skal refereres fra fagsystemet og sier hva de er, f.eks søknad, kartskisse
+1. 1. Oppmålingsdialog refererer disse dokumentene med type og ekstern nøkkel
+
+
 [Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/blob/9400ff26097998a282c7627d997bcdf8d18b4f28/dotnet-source/ks.fiks.io.arkivintegrasjon.tests/UnitTestBrukerhistorie7Oppmalingsdialog.cs#L1-L76)
 
 ## 8)Ekspedering - Sende dokumenter produsert i fagsystem via SvarUt
 
 ## 9)Arkivere div dokumentasjon
+Starter på denne måten: Bruker skanner eller laster opp ulike dokumenter til fagsystem. Kan være avtaler, dokumentasjon av landmåling eller signerte protokoller osv. Fagsystemet oppretter en journalposttype notat og legger disse dokumentene inn i posten
+
+1. Bruker skanner eller laster opp dokumenter i fagsystemet og angir hvilke type dokumenter det er snakk om
+1. Oppmålingsdialog lagrer alle dokument i eget arkiv med kategorisering av type dokument
+1. Bruker angir at fagsystem skal arkivere i arkiv
+1. Oppmålingsdialog sjekker Fiks IO katalogen for å finne konto meldinger skal sendes til
+1. Oppmålingsdialog oppretter et nytt internt notat med de opplastede dokumentene
+
+
 [Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/blob/9400ff26097998a282c7627d997bcdf8d18b4f28/dotnet-source/ks.fiks.io.arkivintegrasjon.tests/UnitTestBrukerhistorie9Oppmalingsdialog.cs#L1-L244)
 
 ## 10)Sjekke om saksnummer finnes i arkiv
+Starter på denne måten: et sjasnummer skal registreres i fagsystemet. Det må valideres at dette nummeret finnes i arkivet
+
+1. Oppmålingsdialog sjekker Fiks IO katalogen for å finne konto meldinger skal sendes til
+1. Programmet søker etter saker gitt saksår og sakssekvensnummer
+1. Dersom en sak blir funnet returneres sant. Hvis ikke returneres usant
+
+
 [Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/blob/9400ff26097998a282c7627d997bcdf8d18b4f28/dotnet-source/ks.fiks.io.arkivintegrasjon.tests/UnitTestBrukerhistorie11Oppmalingsdialog.cs#L1-L67)
 
 ## 11)hente frem et dokument fra arkiv
+
+Starter på denne måten  Fagsystem har dokumentid til dokumenter som det har lagret til arkivet. Dersom bruker ønsker å se på dokumentet hentes det fra arkivet og vises til bruker. Avhengig av hva som er registrert i fagsystem hentes dokument med utgangspunkt i saksår, sakssekvensnummer og dokument tittel eller med utgangspunkt i systemid
+
+1. Hent via systemid. 
+1. 1. Henter dokument med metoden HentFil
+1. 1. Dersom fil inneholder filreferanse last ned dokument fra url
+1. Hent via saksår, sakssekvensnummer og dokument tittel
+1. 1. Finn dokumenter for sak via FinnDokumenterGittSaksnoekkel
+1. 1. Hent fil for dokumentet med Hent fil
+1. 1. Dersom fil inneholder filreferanse last ned dokument fra url
+
+
+
+
 [Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/blob/9400ff26097998a282c7627d997bcdf8d18b4f28/dotnet-source/ks.fiks.io.arkivintegrasjon.tests/UnitTestBrukerhistorie11Oppmalingsdialog.cs#L1-L67)
 ## 12)Hente frem et dokument fra arkiv
 
