@@ -38,8 +38,10 @@ Opprette ny journalpost eller registrering
 5. Journalpost/registrering arkiveres til tilknyttet saksmappe. Journalpost har med arkivstruktur-elementene "journalpost" og "korrespondansepart". Disse 2 elementene finnes ikke i en Registrering. Registrering benyttes til å arkivere journalnotat fra fagsystemet. Melding gis tilbake og lagres som status på arkivdanningen i fagsystemet. 
 
 OppdaterMappe
-OppdaterMappe Tittel skjer når tittel på mappe endres i fagsystemet. 
-OppdaterMappe Beskrivelse skjer når beskrivelse endres for mappe i fagsystemet.  
+OppdaterMappe Tittel skjer når tittel på mappe endres i fagsystemet.
+ 
+OppdaterMappe Beskrivelse skjer når beskrivelse endres for mappe i fagsystemet. 
+ 
 OppdaterMappe PrimaerKlasse skjer når klasse (fnr) endres for objektbasert klassifikasjonssystem. Klassen må knyttes til riktig mappe.
 OppdaterMappe SekundaerKlasse skjer når klasse (sakstype) endres for funksjonsbasert klassifikasjonssystem. Klassen må knyttes til riktig mappe.
 OppdaterMappe Saksdato skjer når dato for saken endres i fagsystemet.
