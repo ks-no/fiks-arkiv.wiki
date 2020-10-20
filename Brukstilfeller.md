@@ -60,7 +60,7 @@ Dersom eksisterende sak kan brukes
 ## 6)KS svarinn Mottak
 
 ## 7)Knytte dokumenter på en sak i arkivet til en sak i fagsystemet
-Starter på denne måten: Søker frem alle dokumenter fra arkiv som er knyttet til en sak. Velger dokumenter som skal knyttes til og hvilken type dokumenter det er snakk om. Søknad kartskisse med mer.
+Starter på denne måten: Søker frem alle dokumenter fra arkiv som er knyttet til en sak. Velger dokumenter som skal knyttes til og hvilken type dokumenter det er snakk om. Søknad, kartskisse med mer.
 
 1. Oppmålingsdialog sjekker Fiks IO katalogen for å finne konto meldinger skal sendes til
 1. Oppmålingsdialog henter alle dokumenter for saken
@@ -75,7 +75,7 @@ Starter på denne måten: Søker frem alle dokumenter fra arkiv som er knyttet t
 ## 8)Ekspedering - Sende dokumenter produsert i fagsystem via SvarUt
 
 ## 9)Arkivere div dokumentasjon
-Starter på denne måten: Bruker skanner eller laster opp ulike dokumenter til fagsystem. Kan være avtaler, dokumentasjon av landmåling eller signerte protokoller osv. Fagsystemet oppretter en journalposttype notat og legger disse dokumentene inn i posten
+Starter på denne måten: Bruker skanner eller laster opp ulike dokumenter til fagsystem. Kan være avtaler, dokumentasjon av landmåling eller signerte protokoller osv. Fagsystemet oppretter en journalpost type notat og legger disse dokumentene inn i journalposten
 
 1. Bruker skanner eller laster opp dokumenter i fagsystemet og angir hvilke type dokumenter det er snakk om
 1. Oppmålingsdialog lagrer alle dokument i eget arkiv med kategorisering av type dokument
@@ -87,7 +87,7 @@ Starter på denne måten: Bruker skanner eller laster opp ulike dokumenter til f
 [Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/blob/9400ff26097998a282c7627d997bcdf8d18b4f28/dotnet-source/ks.fiks.io.arkivintegrasjon.tests/UnitTestBrukerhistorie9Oppmalingsdialog.cs#L1-L244)
 
 ## 10)Sjekke om saksnummer finnes i arkiv
-Starter på denne måten: et sjasnummer skal registreres i fagsystemet. Det må valideres at dette nummeret finnes i arkivet
+Starter på denne måten: Et skasnummer skal registreres i fagsystemet. Det må valideres at dette nummeret finnes i arkivet
 
 1. Oppmålingsdialog sjekker Fiks IO katalogen for å finne konto meldinger skal sendes til
 1. Programmet søker etter saker gitt saksår og sakssekvensnummer
