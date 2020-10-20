@@ -28,7 +28,16 @@ Beregner areal for et rektangel. Bruker angir lengde og bredde programmet finner
 Gjør ikke noe i fagsystemet
 
 ## 2) Visma fagsystem
-Denne er komplisert
+Arkivdanning skjer når en korrespondanse eller journalnotat ferdigstilles i fagsystem. Arkivering knyttes til mappe på nivå1 (dossiermappe) og mappe på nivå 2 (saksmappe tilhørende dossiermappen). Oppdatering av arkiv skjer ved endring av tittel for mappe på nivå 1, ved endring av klasse for mappe på nivå 1 og nivå 2, og ved avslutning av mapper både for nivå 1 og nivå 2. 
+
+Opprette ny journalpost eller registrering
+1. Sjekke om mappe på nivå 1 eksisterer eller ikke. Mappe kan være ordinær mappe eller mappe med spesialiseringen Saksmappe. Melding gis tilbake.
+2. Dersom mappe ikke eksisterer benyttes metadata for mappe for opprette mappe. 
+3. Sjekke om mappe på nivå 2 (saksmappe) eksisterer eller ikke. Melding gis tilbake.
+4. Dersom mappe nivå 2 ikke eksisterer benyttes metadata for spesialisering saksmappe for å opprette mappe nivå 2. ReferanseforelderMappe benyttes for knytning til mappe på nivå 1.
+5. Journalpost/registrering arkiveres til tilknyttet saksmappe. Journalpost har med arkivstruktur-elementene "journalpost" og "korrespondansepart". Disse 2 elementene finnes ikke i en Registrering. Registrering benyttes til å arkivere journalnotat fra fagsystemet. Melding gis tilbake og lagres som status på arkivdanningen i fagsystemet. 
+
+
 
 ## 3) Husbanken oversendelse fra etat til kommune
 
