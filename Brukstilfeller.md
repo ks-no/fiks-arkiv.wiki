@@ -41,7 +41,9 @@ Dersom alltid ny sak
 1. Legg til eventuelt nytt bygningsnummer NyBygning
 1. Opprett ny journalpost med NyJournalpost(Journalpost)
 1. Opprett nytt dokument med NyDokument(dokument)
+
 Dersom eksisterende sak kan brukes
+
 1. Søker frem saker FinnSaksmapper(liste av søkekriterier) enten et matrikkelnummer eller et bygningsnummer
 1. Hvis det ikke finnes en sak av rett type 
 1. 1. Opprett ny sak NySaksmappe(mappe)
