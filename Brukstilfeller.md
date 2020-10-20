@@ -94,6 +94,7 @@ Starter på denne måten: Et skasnummer skal registreres i fagsystemet. Det må 
 1. Dersom en sak blir funnet returneres sant. Hvis ikke returneres usant
 
 
+
 [Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/blob/9400ff26097998a282c7627d997bcdf8d18b4f28/dotnet-source/ks.fiks.io.arkivintegrasjon.tests/UnitTestBrukerhistorie11Oppmalingsdialog.cs#L1-L67)
 
 ## 11)hente frem et dokument fra arkiv
@@ -109,9 +110,9 @@ Starter på denne måten  Fagsystem har dokumentid til dokumenter som det har la
 1. 1. Dersom fil inneholder filreferanse last ned dokument fra url
 
 
+[Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/blob/9400ff26097998a282c7627d997bcdf8d18b4f28/dotnet-source/ks.fiks.io.arkivintegrasjon.tests/UnitTestBrukerhistorie10Oppmalingsdialog.cs#L1-L75)
 
 
-[Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/blob/9400ff26097998a282c7627d997bcdf8d18b4f28/dotnet-source/ks.fiks.io.arkivintegrasjon.tests/UnitTestBrukerhistorie11Oppmalingsdialog.cs#L1-L67)
 ## 12)Hente frem et dokument fra arkiv
 
 ## 13)Hente frem et dokument fra arkiv
