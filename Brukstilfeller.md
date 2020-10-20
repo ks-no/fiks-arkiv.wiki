@@ -43,10 +43,15 @@ OppdaterMappe Tittel skjer når tittel på mappe endres i fagsystemet.
 OppdaterMappe Beskrivelse skjer når beskrivelse endres for mappe i fagsystemet. 
  
 OppdaterMappe PrimaerKlasse skjer når klasse (fnr) endres for objektbasert klassifikasjonssystem. Klassen må knyttes til riktig mappe.
+
 OppdaterMappe SekundaerKlasse skjer når klasse (sakstype) endres for funksjonsbasert klassifikasjonssystem. Klassen må knyttes til riktig mappe.
+
 OppdaterMappe Saksdato skjer når dato for saken endres i fagsystemet.
+
 OppdaterMappe Saksstatus skjer når saken avsluttes/ferdigstilles i fagsystemet.
-OppdaterMappe Saksansvarlig skjer når saksbehandler/ansvarlig endres for saken i fagsystemet. 
+
+OppdaterMappe Saksansvarlig skjer når saksbehandler/ansvarlig endres for saken i fagsystemet.
+ 
 AvsluttMappe skjer når person avsluttes/passiviseres i fagsystemet. Vil gjelde for mappe nivå 1 (dossiermappe).
 
  
