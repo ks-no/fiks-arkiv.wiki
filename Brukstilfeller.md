@@ -24,15 +24,15 @@ Beregner areal for et rektangel. Bruker angir lengde og bredde programmet finner
 [Eksemplekode ](https://github.com/ks-no/gi-arkiv-2.0/wiki/Finn-areal-eksemplekode)
 
 
-## 1)Isy WinMap oppmålingsdialog
+## 1) Isy WinMap oppmålingsdialog
 Gjør ikke noe i fagsystemet
 
-## 2)Visma fagsystem
+## 2) Visma fagsystem
 Denne er komplisert
 
-## 3)Husbanken oversendelse fra etat til kommune
+## 3 )Husbanken oversendelse fra etat til kommune
 
-## 4)Isy Proaktiv
+## 4) Isy Proaktiv
 Starter på denne måten: Etter tilsyn kan det være aktuelt å sende ut noen brev. Noen brukere vil alltid opprette ny sak. Andre vil søke i systemet etter saker på dette matrikkelnummeret med en spesiell klassering og arkivdel og bruke denne saken dersom den finnes. Hvis den ikke finnes opprettes ny sak.
 
 Dersom alltid ny sak
@@ -57,11 +57,22 @@ Dersom eksisterende sak kan brukes
 
 [Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/blob/9400ff26097998a282c7627d997bcdf8d18b4f28/dotnet-source/ks.fiks.io.arkivintegrasjon.tests/UnitTestBrukerhistorie4ProAktiv.cs#L1-L167)
 
-## 5)Arkivering fra Elements eByggesak
+## 5) Arkivering fra Elements eByggesak
+Dette er en toveisprosess for å synkronisere mellom eByggesak og en arkivkjerne. Brukstilfellet beskriver overføringen fra eByggesak til arkivkjernen.
 
-## 6)KS svarinn Mottak
+1. Finnes det arkivsak for denne byggesaken i arkivkjernen?
+1. Hvis nei: Lag arkivsak med referanse til eiendom og fagsak i eByggesak
+1. Hvor hver ferdigstilt journalpost i eByggesak, arkiver denne i arkivkjernen
+> Legges i arkivsaken funnet / laget over
+> Referanse til journalposten i eByggesak
+> Inkluder alle dokumenter fra journalposten i eByggesak
+> Avskriv evt. inngående ved produksjon av utgående
 
-## 7)Knytte dokumenter på en sak i arkivet til en sak i fagsystemet
+Prosessen inkluderer også oppdateringer av saksobjektet, men det er ikke beskrevet her.
+
+## 6) KS svarinn Mottak
+
+## 7) Knytte dokumenter på en sak i arkivet til en sak i fagsystemet
 Starter på denne måten: Søker frem alle dokumenter fra arkiv som er knyttet til en sak. Velger dokumenter som skal knyttes til og hvilken type dokumenter det er snakk om. Søknad, kartskisse med mer.
 
 1. Oppmålingsdialog sjekker Fiks IO katalogen for å finne konto meldinger skal sendes til
@@ -74,9 +85,9 @@ Starter på denne måten: Søker frem alle dokumenter fra arkiv som er knyttet t
 
 [Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/blob/9400ff26097998a282c7627d997bcdf8d18b4f28/dotnet-source/ks.fiks.io.arkivintegrasjon.tests/UnitTestBrukerhistorie7Oppmalingsdialog.cs#L1-L76)
 
-## 8)Ekspedering - Sende dokumenter produsert i fagsystem via SvarUt
+## 8) Ekspedering - Sende dokumenter produsert i fagsystem via SvarUt
 
-## 9)Arkivere div dokumentasjon
+## 9) Arkivere div dokumentasjon
 Starter på denne måten: Bruker skanner eller laster opp ulike dokumenter til fagsystem. Kan være avtaler, dokumentasjon av landmåling eller signerte protokoller osv. Fagsystemet oppretter en journalpost type notat og legger disse dokumentene inn i journalposten
 
 1. Bruker skanner eller laster opp dokumenter i fagsystemet og angir hvilke type dokumenter det er snakk om
@@ -88,7 +99,7 @@ Starter på denne måten: Bruker skanner eller laster opp ulike dokumenter til f
 
 [Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/blob/9400ff26097998a282c7627d997bcdf8d18b4f28/dotnet-source/ks.fiks.io.arkivintegrasjon.tests/UnitTestBrukerhistorie9Oppmalingsdialog.cs#L1-L244)
 
-## 10)Sjekke om saksnummer finnes i arkiv
+## 10) Sjekke om saksnummer finnes i arkiv
 Starter på denne måten: Et skasnummer skal registreres i fagsystemet. Det må valideres at dette nummeret finnes i arkivet
 
 1. Oppmålingsdialog sjekker Fiks IO katalogen for å finne konto meldinger skal sendes til
@@ -99,7 +110,7 @@ Starter på denne måten: Et skasnummer skal registreres i fagsystemet. Det må 
 
 [Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/blob/9400ff26097998a282c7627d997bcdf8d18b4f28/dotnet-source/ks.fiks.io.arkivintegrasjon.tests/UnitTestBrukerhistorie11Oppmalingsdialog.cs#L1-L67)
 
-## 11)hente frem et dokument fra arkiv
+## 11) Hente frem et dokument fra arkiv
 
 Starter på denne måten  Fagsystem har dokumentid til dokumenter som det har lagret til arkivet. Dersom bruker ønsker å se på dokumentet hentes det fra arkivet og vises til bruker. Avhengig av hva som er registrert i fagsystem hentes dokument med utgangspunkt i saksår, sakssekvensnummer og dokument tittel eller med utgangspunkt i systemid
 
@@ -115,21 +126,22 @@ Starter på denne måten  Fagsystem har dokumentid til dokumenter som det har la
 [Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/blob/9400ff26097998a282c7627d997bcdf8d18b4f28/dotnet-source/ks.fiks.io.arkivintegrasjon.tests/UnitTestBrukerhistorie10Oppmalingsdialog.cs#L1-L75)
 
 
-## 12)Hente frem et dokument fra arkiv
+## 12) Hente frem et dokument fra arkiv
 
-## 13)Hente frem et dokument fra arkiv
+## 13) Hente frem et dokument fra arkiv
 
-## 14)Hente restanseliste og liste under arbeid fra fagsystem
-Bør utgå fra GI Arkiv og heller inngå i GI Sak
+## 14) Hente restanseliste og liste under arbeid fra fagsystem
+Utgår fra GI Arkiv. Kandidat for GI Sak.
 
-## 15)Abonere på endringer i mappe eller arkivdel
+## 15) Abonnere på endringer i mappe eller arkivdel
 
-## 16)fagsystem vil erstatte en registrering
+## 16) Fagsystem vil erstatte en registrering
+Dette må gjøres via tjeneste for å la eksisterende registrering utgå (arkiverte data kan ikke endres).
 
-## 17)Ny Klasse
+## 17) Ny Klasse
 
-## 18)Endring av klasse
+## 18) Endring av klasse
 
-## 19)Integrasjon mot fagsystem hvor brukere ikke synkroniseres
+## 19) Integrasjon mot fagsystem hvor brukere ikke synkroniseres
 
-## 20)Kvalitetssikring av saksbehandler/faginstans offentlighetsvurdering
+## 20) Kvalitetssikring av saksbehandler/faginstans offentlighetsvurdering
