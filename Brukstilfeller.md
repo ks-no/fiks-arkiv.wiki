@@ -63,10 +63,13 @@ Dette er en toveisprosess for å synkronisere mellom eByggesak og en arkivkjerne
 1. Finnes det arkivsak for denne byggesaken i arkivkjernen?
 1. Hvis nei: Lag arkivsak med referanse til eiendom og fagsak i eByggesak
 1. Hvor hver ferdigstilt journalpost i eByggesak, arkiver denne i arkivkjernen
-> Legges i arkivsaken funnet / laget over
-> Referanse til journalposten i eByggesak
-> Inkluder alle dokumenter fra journalposten i eByggesak
-> Avskriv evt. inngående ved produksjon av utgående
+* Legges i arkivsaken funnet / laget over
+* Referanse til journalposten i eByggesak
+* Inkluder alle dokumenter fra journalposten i eByggesak
+* Avskriv evt. inngående ved produksjon av utgående
+
+[Eksempelkode](https://github.com/ks-no/gi-arkiv-2.0/blob/master/dotnet-source/ks.fiks.io.fagsystem.arkiv.sample/Brukerhistorie5ArkiverEbyggesak.cs)
+[Enhetstest](https://github.com/ks-no/gi-arkiv-2.0/blob/master/dotnet-source/ks.fiks.io.arkivintegrasjon.tests/UnitTestBrukerhistorie5ArkiverEbyggesak.cs)
 
 Prosessen inkluderer også oppdateringer av saksobjektet, men det er ikke beskrevet her.
 
