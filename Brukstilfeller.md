@@ -30,7 +30,7 @@ Gjør ikke noe i fagsystemet
 ## 2) Visma fagsystem
 Denne er komplisert
 
-## 3 )Husbanken oversendelse fra etat til kommune
+## 3) Husbanken oversendelse fra etat til kommune
 
 ## 4) Isy Proaktiv
 Starter på denne måten: Etter tilsyn kan det være aktuelt å sende ut noen brev. Noen brukere vil alltid opprette ny sak. Andre vil søke i systemet etter saker på dette matrikkelnummeret med en spesiell klassering og arkivdel og bruke denne saken dersom den finnes. Hvis den ikke finnes opprettes ny sak.
