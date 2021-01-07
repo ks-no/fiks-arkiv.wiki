@@ -166,6 +166,9 @@ Starter på denne måten  Fagsystem har dokumentid til dokumenter som det har la
 Utgår fra GI Arkiv. Kandidat for GI Sak.
 
 ## 15) Abonnere på endringer i mappe eller arkivdel
+Fagsystem vil ha varsel når det kommer nye journalposter på mappe eller nye mapper på arkivdel.
+F.eks om det er felles postmottak til arkivet.
+Eller politisk vedtak på et saksfremlegg. 
 
 ## 16) Fagsystem vil erstatte en registrering
 Dette må gjøres via tjeneste for å la eksisterende registrering utgå (arkiverte data kan ikke endres).
