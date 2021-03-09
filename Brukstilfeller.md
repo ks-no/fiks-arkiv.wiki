@@ -60,6 +60,43 @@ AvsluttMappe skjer når person avsluttes/passiviseres i fagsystemet. Vil gjelde 
 
 
 ## 3) Husbanken oversendelse fra etat til kommune
+Søknad mottatt i husbanken:
+
+1:
+Husbanken sjekker Fiks IO katalogen og finner arkiv som støtter protokollen i kommunen søknaden skal sendes til.
+Husbanken lager InngåendeJournalPost på ny mappe og sender til kommunen.
+Tittel=Startlån søknad(Ref=e4reke, SakId=e4reke)
+korrespondansepart, avsender.navn: <navn på søker>, avsender.fødselsnr: <fnr på søker>
+eksternId: ref=e4reke, saksreferanse= 9hs2ir, sakid=e4reke
+Legger ved alle filer i søknaden, kun pdf filer.
+Husbanken mottar kvittering fra kommunen arkiv om at journalpost/mappe er arkivert
+
+2. 
+Husbanken har mottatt ettersendte vedlegg:
+Husbanken sjekker Fiks IO katalogen og finner arkiv som støtter protokollen i kommunen søknaden skal sendes til (eller bruker samme Fiks IO konto som søknaden ble sendt til).
+Husbanken lager InngåendeJournalPost på eksisterende mappe og sender til kommunen.
+Tittel=Startlån ettersendt vedlegg(Ref=e4reke, SakId=e4reke)
+korrespondansepart,  avsender.navn: <navn på søker>, avsender.fødselsnr: <fnr på søker>
+eksternId: ref=e4reke, saksreferanse= 9hs2ir, sakid=e4reke
+Legger ved alle filer i søknaden, kun pdf filer.
+Husbanken mottar kvittering fra kommunen arkiv om at journalpost/mappe er arkivert
+Husbanken fatter vedtak i saken:
+Husbanken sjekker Fiks IO katalogen og finner arkiv som støtter protokollen i kommunen søknaden skal sendes til. (eller bruker samme Fiks IO konto som søknaden ble sendt til)
+Husbanken lager UtgåendeJournalPost på eksisterende mappe og sender til kommunen.
+Tittel=Vedtak og vedtaksgrunnlag for vedtaket(Ref=e4reke, SakId=e4reke)
+korrespondansepart, mottaker.navn: <navn på søker>, mottaker.fødselsnr: <fnr på søker>
+eksternId: ref=e4reke, saksreferanse= 9hs2ir, sakid=e4reke
+Legger ved alle filer i vedtak, kun pdf
+Husbanken mottar kvittering fra kommunen arkiv om at journalpost/mappe er arkivert
+
+3.
+Husbanken lager internt notat:
+Husbanken sjekker Fiks IO katalogen og finner arkiv som støtter protokollen i kommunen søknaden skal sendes til. (eller bruker samme Fiks IO konto som søknaden ble sendt til)
+Husbanken lager Internt notat på eksisterende mappe og sender til kommunen.
+Tittel=Internt notat ved innstilling(Ref=e4reke, SakId=e4reke)
+eksternId: ref=e4reke, saksreferanse= 9hs2ir, sakid=e4reke
+Legger ved alle filer i vedtak, kun pdf
+Husbanken mottar kvittering fra kommunen arkiv om at journalpost/mappe er arkivert
 
 ## 4) Isy Proaktiv
 Starter på denne måten: Etter tilsyn kan det være aktuelt å sende ut noen brev. Noen brukere vil alltid opprette ny sak. Andre vil søke i systemet etter saker på dette matrikkelnummeret med en spesiell klassering og arkivdel og bruke denne saken dersom den finnes. Hvis den ikke finnes opprettes ny sak.
