@@ -10,8 +10,6 @@ Dokumentasjonen her er tenkt som undersider til https://ks-no.github.io/fiks-pla
 - `no.ks.fiks.gi.arkivintegrasjon.oppdatering.arkivmelding.v1`
 - `no.ks.fiks.gi.arkivintegrasjon.oppdatering.avsluttmappe.v1` (kandidat)
 - `no.ks.fiks.gi.arkivintegrasjon.oppdatering.saksansvarlig.v1` (kandidat)
-
 - `no.ks.fiks.gi.arkivintegrasjon.kvittering.v1`
-
 - `no.ks.fiks.gi.arkivintegrasjon.mottatt.v1`
 - `no.ks.fiks.gi.arkivintegrasjon.feil.v1`
