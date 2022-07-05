@@ -1,6 +1,13 @@
 Welcome to the gi-arkiv-2.0 wiki!
 
-## Hovedobjektene i GeoIntegrasjon Arkiv
+## Dokumentasjon
+
+For oppdatert dokumentasjon om Fiks-Arkiv og implementasjonsdetaljer for protokollen anbefaler vi å se på sidene for ks-no.github.no her:
+https://ks-no.github.io/fiks-plattform/tjenester/fiksio/arkiv/
+
+Der finner man lenker til Github prosjekter som brukes av protokollen.
+
+## Hovedobjektene i Fiks Arkiv
 Datamodellen følger Noark 5.
 Noark 5 er dokumentert her: [Noark 5-standarden](https://www.arkivverket.no/forvaltning-og-utvikling/noark-standarden/noark-5/noark5-standarden)
 
