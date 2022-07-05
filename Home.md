@@ -5,7 +5,7 @@ Welcome to the gi-arkiv-2.0 wiki!
 For oppdatert dokumentasjon om Fiks-Arkiv og implementasjonsdetaljer for protokollen anbefaler vi å se på sidene for ks-no.github.no her:
 https://ks-no.github.io/fiks-plattform/tjenester/fiksio/arkiv/
 
-Der finner man lenker til Github prosjekter som brukes av protokollen.
+Der finner man f.eks. lenker til Github prosjekter som hører sammen med protokollen.
 
 ## Hovedobjektene i Fiks Arkiv
 Datamodellen følger Noark 5.
