@@ -2,7 +2,7 @@ Welcome to the gi-arkiv-2.0 wiki!
 
 ## Dokumentasjon
 
-For oppdatert dokumentasjon om Fiks-Arkiv og implementasjonsdetaljer for protokollen anbefaler vi å se på sidene for ks-no.github.no her:
+For oppdatert dokumentasjon om Fiks-Arkiv og implementasjonsdetaljer for protokollen anbefaler vi å se på sidene for Fiks-Arkiv protokollen og Fiks-Protokoll på ks-no.github.no her:
 https://ks-no.github.io/fiks-plattform/tjenester/fiksio/arkiv/
 
 Der finner man f.eks. lenker til Github prosjekter som hører sammen med protokollen.
